@@ -4,92 +4,102 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script src="/App/page.js"></script>
+<base target='_blank'></base>
 </head>
 <body>
 
-<section><h2>注意力機制</h2>
-<ul>
-	<li>在深度學習中，特別是像 Transformer 這樣的模型，注意力機制（Attention Mechanism）扮演著核心角色。</li>
-	<li>它允許模型在處理序列資料時，能夠「關注」到序列中最重要的部分。</li>
-	<li>自注意力（<b>Self-Attention</b>）和交叉注意力（<b>Cross-Attention</b>）是兩種主要的機制，它們在編碼器（Encoder）和解碼器（Decoder）中的作用和順序有所不同。</li>
-</ul>
+<section class='page col'>
+	<div class='h1 ac' style='margin-bottom:1em'>大語言模型<br/>Larget Language Model</div>
+	<div class="frame">
+		<div>😊 <a href="mailto:porshenlai@gm.chihlee.edu.tw">Porshen Lai</a></div>
+		<div>🎓 Department of Finance,</div>
+		<div>🏫 Chihlee University of Technology</div>
+		<div>🕑 2026, Winter</div>
+	</div>
 </section>
 
-<section><h2>自注意力機制 (Self-Attention)</h2>
-<ul data-x='math'>
-	<li>自注意力機制讓模型在處理一個序列時，能將序列中的每一個元素都與同一個序列中的所有其他元素進行關聯，從而為該元素產生一個更豐富的表示。</li>
-	<li class='fold'><h3 data-h='fold'>定義與功能：</h3><ul>
-		<li><b>查詢向量（Query, $Q$）：</b> 來自於當前需要被關注的元素。它代表了我們正在尋找的「資訊」。</li>
-		<li><b>鍵向量（Key, $K$）：</b> 來自於序列中的所有元素。它代表了其他元素所「提供」的資訊。</li>
-		<li><b>值向量（Value, $V$）：</b> 來自於序列中的所有元素。它包含了我們想要「提取」的實際資訊。</li>
-	</ul></li>
-	<li class='fold'><h3 data-h='fold'>運作過程：</h3><ol>
-		<li>對於序列中的每個元素，我們將其輸入向量分別轉換為 $Q$、$K$ 和 $V$ 三個向量。</li>
-		<li>計算每個 $Q$ 與所有 $K$ 的點積（Dot Product），這會得到一個相似度分數。這個分數代表了當前元素與序列中所有其他元素之間的關聯程度。</li>
-		<li>將這些分數進行縮放（Scaled）後，再使用 <b>Softmax</b> 函數將其轉換為權重，這些權重的總和為 1。</li>
-		<li>最後，將這些權重與對應的 $V$ 向量進行加權求和，得到該元素的最終輸出向量。這個輸出向量融合了整個序列中所有元素的信息，但會更側重於與當前元素關聯度高的部分。</li>
-	</ol></li>
-	<li class='fold'><h3 data-h='fold'>在編碼器中的應用：</h3><ul>
-		<li>編碼器中的每一層都包含一個自注意力層。</li>
-		<li>輸入的序列，例如一個句子 "I am a student"，每個詞都會與句子中的所有詞進行自注意力運算。</li>
-		<li>在這個過程中，$Q$、$K$、$V$ 都來自於編碼器前一層的輸出（或第一層的輸入嵌入向量）。</li>
-		<li>其目的是讓編碼器能夠理解句子中詞彙間的內部關係和上下文。</li>
-	</ul></li>
-</ul>
+<section>
+	<h2>語言模型生成服務</h2>
+	<ul>
+		<li class='fold'><h3 data-h='fold'>Open-AI（美國）：<a href='https://chatgpt.com/'>Chat GPT</a></h3><ul>
+			<li><b>特色：</b> 領先的通用大型語言模型，具備原生全模態（文字、圖像、音訊、即時視訊）與進階推理（o 系列／GPT-5 架構）、自動化編碼與自主代理（Agent）能力。</li>
+			<li><b>商業模式：</b> 個人／團隊訂閱制（Plus／Pro／Team／Enterprise）、開發者 API 按 token 計費、客製化企業合約。</li>
+			<li><b>Ollama：</b> gpt-oss（含 gpt-oss:20b、gpt-oss:120b）</li>
+		</ul></li>
+		<li class='fold'><h3 data-h='fold'>Google（美國）：<a href='https://gemini.google.com/'>Gemini</a></h3><ul>
+			<li><b>特色：</b> 面向企業級應用的通用 AI 平台，具備原生多模態、超長上下文（百萬級 token）、深度搜尋研究（Deep Research）與 Google Cloud／Workspace 生態系無縫整合。</li>
+			<li><b>商業模式：</b> 雲端平台服務（Vertex AI）、個人與企業訂閱制（Google One AI Premium／Workspace 附加方案）、API 按量計費。</li>
+			<li><b>Ollama：</b> gemma4（最新主力，支援多模態與推理）</li>
+		</ul></li>
+		<li class='fold'><h3 data-h='fold'>Anthropic（美國）：<a href='https://claude.ai/'>Claude</a></h3><ul>
+			<li><b>特色：</b> 強調「安全、可控與企業專業用途」；在複雜編碼（如 Claude Code）、長流程自主任務、邏輯推理與自然語言寫作上表現突出。</li>
+			<li><b>商業模式：</b> 個人與團隊訂閱制（Pro／Max／Team／Enterprise）、API 按 token 計費，並透過 AWS Bedrock 與 Google Cloud Vertex AI 分銷。</li>
+		</ul></li>
+		<li class='fold'><h3 data-h='fold'>Meta（美國）：<a href='https://dev.meta.ai/llama'>llama</a> 與 <a href='https://dev.meta.ai/models/muse-wonder'>Muse</a></h3><ul>
+			<li><b>特色：</b> 全球開源權重標竿，具備 MoE 架構、原生多模態與超長上下文（最高千萬級 token）；全尺寸覆蓋，極適合企業地端私有化部署與微調。</li>
+			<li><b>商業模式：</b> 社群免費商用授權（企業可零授權費自架，月活超 7 億須另申請）、透過 AWS／Azure 等雲端平台代管 API 計費，並整合至旗下社群生態。</li>
+			<li><b>Ollama：</b>llama4、llama3.3、llama3.2、llama3.1、llama3.2-vision</li>
+		</ul></li>
+		<li class='fold'><h3 data-h='fold'>Microsoft（美國）：<a href='https://azure.microsoft.com/en-us/products/ai-foundry/models/openai'>Azure OpenAI 服務</a></h3><ul>
+			<li><b>特色：</b> 將 OpenAI 與多款前沿模型整合至 Azure 雲端平台，為大型企業提供私有化雲端部署、資安合規、內容過濾與治理監控環境。</li>
+			<li><b>商業模式：</b> 雲端隨付隨用（按 token／運算資源計費）、預置吞吐量（PTU）企業年度合約。</li>
+			<li><b>Ollama：</b> Phi</li>
+		</ul></li>
+		<li class='fold'><h3 data-h='fold'>xAI（美國）：<a href='https://grok.com/'>Grok</a></h3><ul>
+			<li><b>特色：</b> 深度整合 X（原 Twitter）即時社群與網路資訊流（支援 DeepSearch 深度檢索），具備超長上下文與高強度推理／編碼模型（如 Grok 4 系列、Grok Build），回答風格較直接、幽默且限制較少。</li></li>
+			<li><b>商業模式：</b> 多元訂閱制（綁定 X Premium / Premium+ 會員，或獨立訂閱 SuperGrok / SuperGrok Heavy）、企業級方案（Grok Business 強調資料隱私與不參與訓練）、開發者 API（按 token 計費，並上架 Azure 等第三方雲端）。</li>
+		</ul></li>
+		<li class='fold'><h3 data-h='fold'>Hugging Face（美國）：<a href='https://huggingface.co/'>Hugging Face Inference Providers</a></h3><ul>
+			<li><b>特色：</b> 全球最大開源 AI 社群平台，提供統一 API 入口整合多家底層算力與推理服務商，支援數萬款開源模型一鍵切換與部署。</li>
+			<li><b>商業模式：</b> 免費社群層＋按算力／token 計費（Inference API）、專屬端點託管（Dedicated Endpoints）、企業版平台訂閱（Enterprise Hub）。</li>
+		</ul></li>
+		<li class='fold'><h3 data-h='fold'>Mistral AI（法國）：Mistral AI（Le Chat / 商業模型）</h3><ul>
+			<li><b>特色：</b> 歐洲指標性 AI 企業，主打歐洲本地化、高效率架構、法規遵從與數據主權，採「開源權重＋商用閉源旗艦」雙軌策略。</li>
+			<li><b>商業模式：</b> 開發者 API 按 token 計費、消費端訂閱（Le Chat Pro）、企業級私有雲／地端（On-Premises）部署與客製化授權。</li>
+			<li><b>Ollama：</b> mistral、mistral-nemo、mistral-small、devstral、mixtral</li>
+		</ul></li>
+		<li class='fold'><h3 data-h='fold'>OpenEuroLLM（歐洲）：OpenEuroLLM Initiative</h3><ul>
+			<li><b>特色：</b> 歐盟支持之跨國聯盟倡議，專注於涵蓋歐洲所有官方與少數語言、文化多樣性的大規模開源基礎模型，強調完全透明與符合《歐盟 AI 法案》。</li>
+			<li><b>商業模式：</b> 模型、訓練程式碼與資料集全面開源，供歐洲公私部門、研究機構與新創免費取用，進而衍生商業應用與顧問服務。</li>
+		</ul></li>
+		<li class='fold'><h3 data-h='fold'>DeepSeek AI（中國）：DeepSeek</h3><ul>
+			<li><b>特色：</b> 以極致架構創新（如 MoE、強化學習推理）大幅降低訓練與推理成本，開源模型性能比肩國際一線閉源旗艦，引發全球價格與開源競爭。</li>
+			<li><b>商業模式：</b> 極具價格競爭力的 API 按 token 計費、開源權重（MIT／寬鬆授權）搭配企業級客製化與私有部署服務。</li>
+			<li><b>Ollama：</b> deepseek-r1（推理主力），deepseek-v3（通用主力），deepseek-coder-v2（程式專用）</li>
+		</ul></li>
+		<li class='fold'><h3 data-h='fold'>智谱 AI（中國）：Zhipu AI（GLM 系列／清言）</h3><ul>
+			<li><b>特色：</b> 中國領先的通用大模型平台，具備全模態理解生成、Agent 自主操作（AutoGLM）與長上下文能力，深耕政企與產業落地場景。</li>
+			<li><b>商業模式：</b> MaaS（模型即服務）API 呼叫計費、C 端應用會員訂閱、企業私有化部署與垂直行業解決方案。</li>
+			<li><b>Ollama：</b> glm4（通用對話／工具呼叫），codegeex4（程式生成）</li>
+		</ul></li>
+	</ul>
 </section>
 
-<section><h2>交叉注意力機制 (Cross-Attention)</h2>
-<ul>
-	<li>交叉注意力機制，也稱為編碼器-解碼器注意力（Encoder-Decoder Attention），允許解碼器在生成輸出序列時，能夠「關注」到輸入序列（由編碼器處理的序列）。</li>
-	<li class='fold'><h3 data-h='fold'>定義與功能：</h3><ul>
-		<li><b>查詢向量（Query, $Q$）：</b> 來自於解碼器當前正在處理的單個元素（例如，正在生成的詞）。</li>
-		<li><b>鍵向量（Key, $K$）：</b> 來自於<b>編碼器</b>輸出的整個序列。</li>
-		<li><b>值向量（Value, $V$）：</b> 來自於<b>編碼器</b>輸出的整個序列。</li>
-	</ul></li>
-	<li class='fold'><h3 data-h='fold'>運作過程：</h3><ol>
-		<li>解碼器在每個解碼步驟中，將當前生成的詞向量轉換為 $Q$ 向量。</li>
-		<li>來自於<b>編碼器最終輸出</b>的整個序列被轉換為 $K$ 和 $V$ 向量。</li>
-		<li>計算來自解碼器的 $Q$ 與來自編碼器的所有 $K$ 的點積，得到相似度分數。</li>
-		<li>將分數進行縮放並通過 Softmax 函數轉換為權重。</li>
-		<li>將這些權重與來自編碼器的 $V$ 向量進行加權求和，得到一個新的上下文向量。這個向量捕捉了輸入序列中與當前解碼步驟最相關的資訊。</li>
-	</ol></li>
-	<li class='fold'><h3 data-h='fold'>在解碼器中的應用與前傳順序：</h3><ul>
-		<li>解碼器中的每一層通常包含兩個注意力子層：<ol>
-			<li><b>遮罩自注意力（Masked Self-Attention）：</b><ul>
-				<li>位於解碼器最底層。</li>
-				<li>功能是讓解碼器在生成第 $i$ 個詞時，只能「看見」並關注到已經生成的第 1 到 $i-1$ 個詞。這是一種因果關係的約束，防止模型在生成時偷看未來的信息。</li>
-				<li>在這裡，$Q$、$K$、$V$ 都來自於解碼器前一層的輸出（或第一層的輸入嵌入向量）。</li>
-			</ul></li>
-			<li><b>交叉注意力（Cross-Attention）：</b><ul>
-				<li>位於遮罩自注意力之後。</li>
-				<li>功能是讓解碼器能夠將當前生成的詞（$Q$）與編碼器處理過的<b>輸入序列</b>（$K$、$V$）進行關聯。</li>
-				<li><b>$K$ 和 $V$ 向量</b>在整個解碼過程中保持不變，它們都是由<b>編碼器最後一層的輸出</b>所產生的。</li>
-				<li><b>$Q$ 向量</b>則是在每個解碼步驟中，由解碼器<b>當前層的遮罩自注意力輸出</b>所產生。</li>
-				<li>這個機制是實現機器翻譯等任務的關鍵，它允許解碼器在生成翻譯時參考原始句子的內容。</li>
-			</ul></li>
-		</ol></li>
-	</ul></li>
-</ul>
+<section>
+	<h2>地端語言模型</h2>
+	<ul>
+		<li><h3>(Git Hub) <a href='https://github.com/porshenlai/aioweb/'>Sample Code</a></h3><ul>
+			<li><pre>Invoke-RestMethod -OutFile aioweb.zip https://github.com/porshenlai/aioweb/archive/refs/heads/main.zip</pre></li>
+			<li><pre>Expand-Archive -Path aioweb.zip -DestinationPath aioweb</pre></li>
+			<li><pre>&amp; aioweb\aioweb-main\play.bat</pre></li>
+		</ul></li>
+		<li><h3><a href='https://ollama.com/'>Ollama</a></h3><ul>
+			<li><pre>irm https://ollama.com/install.ps1 | iex</pre></li>
+			<li><pre>ollama run gemma3:latest</pre></li>
+		</ul></li>
+		<li><h3><a href='https://ollama.com/models'>Ollama GGUF Models</a></h3></li>
+		<li><h3><a href='https://developers.google.com/edge/gallery'>Google AI Edge Gallery</a></h3></li>
+		<li><h3><a href='https://huggingface.co/models'>Hugging Face</a></h3></li>
+		</ul></li>
+	</ul>
 </section>
 
-<section><h2>注意力機制總結</h2>
-<ul>
-	<li><b>編碼器</b>主要使用<b>自注意力</b>，目的是深入理解<b>輸入序列</b>的內部上下文和關係。</li>
-	<li><b>解碼器</b>則同時使用<b>遮罩自注意力</b>和<b>交叉注意力</b>。</li>
-	<li><b>遮罩自注意力</b>用於理解<b>輸出序列</b>自身已生成部分之間的上下文。</li>
-	<li><b>交叉注意力</b>則負責將<b>解碼器的輸出（$Q$）</b>與<b>編碼器的輸出（$K$, $V$）</b>進行連接，實現跨序列的資訊傳遞和對齊。</li>
-	<li>這種前後順序的設計讓 Transformer 模型能有效地在編碼器中捕捉輸入的豐富語義，並在解碼器中利用這些語義來逐步生成準確的輸出序列。</li>
-</ul>
-</section>
-
-<section><h2>📝 翻譯、摘要、問答任務比較</h2>
-<ul>
-	<li><h3>🎯 任務目標與模型結構差異</h3><ul>
+<section><h2>🎯 翻譯、摘要、與問答任務</h2>
 	<table class='std'><thead><tr>
 		<th><b>特性</b></th>
-		<th><b>機器翻譯 (Machine Translation)</b></th>
-		<th><b>文本摘要 (Text Summarization)</b></th>
-		<th><b>問答系統 (Question Answering, QA)</b></th>
+		<th><b>機器翻譯<br/>(Machine Translation)</b></th>
+		<th><b>文本摘要<br/>(Text Summarization)</b></th>
+		<th><b>問答系統<br/>(Question Answering, QA)</b></th>
 	</tr></thead>
 	<tbody style='font-size:70%'><tr>
 		<td><b>任務目標</b></td>
@@ -117,35 +127,97 @@
 		<td><b>生成式</b>（抽象式）或 <b>抽取式</b>（Extractive）</td>
 		<td><b>抽取式</b>（指向文本片段）或 <b>生成式</b>（抽象式）</td>
 	</tr></tbody></table>
-	</ul></li>
+</section>
 
-	<li><h3>🧠 注意力機制 (Attention) 在三種任務中的差異</h3><ul>
+<section>
+	<h2>注意力機制</h2>
+	<ul data-x='math'>
+		<li>允許模型在處理序列資料時，能夠「關注」到序列中最重要的部分。</li>
+		<li class='fold'><h3 data-h='fold'>自注意力（Self-Attention）</h3><ul>
+			<li>自注意力機制讓模型在處理一個序列時，能將序列中的每一個元素都與同一個序列中的所有其他元素進行關聯，從而為該元素產生一個更豐富的表示。</li>
+			<li><h4>定義與功能：</h4><ul>
+				<li><b>查詢向量（Query, $Q$）：</b> 來自於當前需要被關注的元素。它代表了我們正在尋找的「資訊」。</li>
+				<li><b>鍵向量（Key, $K$）：</b> 來自於序列中的所有元素。它代表了其他元素所「提供」的資訊。</li>
+				<li><b>值向量（Value, $V$）：</b> 來自於序列中的所有元素。它包含了我們想要「提取」的實際資訊。</li>
+			</ul></li>
+			<li><h4>運作過程：</h4><ol>
+				<li>對於序列中的每個元素，我們將其輸入向量分別轉換為 $Q$、$K$ 和 $V$ 三個向量。</li>
+				<li>計算每個 $Q$ 與所有 $K$ 的點積（Dot Product），這會得到一個相似度分數。這個分數代表了當前元素與序列中所有其他元素之間的關聯程度。</li>
+				<li>將這些分數進行縮放（Scaled）後，再使用 <b>Softmax</b> 函數將其轉換為權重，這些權重的總和為 1。</li>
+				<li>最後，將這些權重與對應的 $V$ 向量進行加權求和，得到該元素的最終輸出向量。這個輸出向量融合了整個序列中所有元素的信息，但會更側重於與當前元素關聯度高的部分。</li>
+			</ol></li>
+			<li><h4>在編碼器（Encoder）中的應用：</h4><ul>
+				<li>編碼器中的每一層都包含一個自注意力層。</li>
+				<li>輸入的序列，例如一個句子 "I am a student"，每個詞都會與句子中的所有詞進行自注意力運算。</li>
+				<li>在這個過程中，$Q$、$K$、$V$ 都來自於編碼器前一層的輸出（或第一層的輸入嵌入向量）。</li>
+				<li>其目的是讓編碼器能夠理解句子中詞彙間的內部關係和上下文。</li>
+			</ul></li>
+		</ul></li>
+		<li class='fold'><h3 data-h='fold'>交叉注意力（Cross-Attention）</h3><ul>
+			<li>交叉注意力機制，也稱為編碼器-解碼器注意力（Encoder-Decoder Attention），允許解碼器在生成輸出序列時，能夠「關注」到輸入序列（由編碼器處理的序列）。</li>
+			<li><h4>定義與功能：</h4><ul>
+				<li><b>查詢向量（Query, $Q$）：</b> 來自於解碼器當前正在處理的單個元素（例如，正在生成的詞）。</li>
+				<li><b>鍵向量（Key, $K$）：</b> 來自於<b>編碼器</b>輸出的整個序列。</li>
+				<li><b>值向量（Value, $V$）：</b> 來自於<b>編碼器</b>輸出的整個序列。</li>
+			</ul></li>
+			<li><h4>運作過程：</h4><ol>
+				<li>解碼器在每個解碼步驟中，將當前生成的詞向量轉換為 $Q$ 向量。</li>
+				<li>來自於<b>編碼器最終輸出</b>的整個序列被轉換為 $K$ 和 $V$ 向量。</li>
+				<li>計算來自解碼器的 $Q$ 與來自編碼器的所有 $K$ 的點積，得到相似度分數。</li>
+				<li>將分數進行縮放並通過 Softmax 函數轉換為權重。</li>
+				<li>將這些權重與來自編碼器的 $V$ 向量進行加權求和，得到一個新的上下文向量。這個向量捕捉了輸入序列中與當前解碼步驟最相關的資訊。</li>
+			</ol></li>
+			<li><h4>在解碼器（Decoder）中的應用與前傳順序：</h4><ul>
+				<li>解碼器中的每一層通常包含兩個注意力子層：<ol>
+					<li><b>遮罩自注意力（Masked Self-Attention）：</b><ul>
+						<li>位於解碼器最底層。</li>
+						<li>功能是讓解碼器在生成第 $i$ 個詞時，只能「看見」並關注到已經生成的第 1 到 $i-1$ 個詞。這是一種因果關係的約束，防止模型在生成時偷看未來的信息。</li>
+						<li>在這裡，$Q$、$K$、$V$ 都來自於解碼器前一層的輸出（或第一層的輸入嵌入向量）。</li>
+					</ul></li>
+					<li><b>交叉注意力（Cross-Attention）：</b><ul>
+						<li>位於遮罩自注意力之後。</li>
+						<li>功能是讓解碼器能夠將當前生成的詞（$Q$）與編碼器處理過的<b>輸入序列</b>（$K$、$V$）進行關聯。</li>
+						<li><b>$K$ 和 $V$ 向量</b>在整個解碼過程中保持不變，它們都是由<b>編碼器最後一層的輸出</b>所產生的。</li>
+						<li><b>$Q$ 向量</b>則是在每個解碼步驟中，由解碼器<b>當前層的遮罩自注意力輸出</b>所產生。</li>
+						<li>這個機制是實現機器翻譯等任務的關鍵，它允許解碼器在生成翻譯時參考原始句子的內容。</li>
+					</ul></li>
+				</ol></li>
+			</ul></li>
+		</ul></li>
+		<li><b>編碼器</b>主要使用<b>自注意力</b>，目的是深入理解<b>輸入序列</b>的內部上下文和關係。</li>
+		<li><b>解碼器</b>則同時使用<b>遮罩自注意力</b>和<b>交叉注意力</b>。</li>
+		<li><b>遮罩自注意力</b>用於理解<b>輸出序列</b>自身已生成部分之間的上下文。</li>
+		<li><b>交叉注意力</b>負責將<b>解碼器輸出（$Q$）</b>與<b>編碼器輸出（$K$, $V$）</b>進行連接，實現跨序列的資訊傳遞和對齊。</li>
+		<li>這種前後順序的設計讓 Transformer 模型能有效地在編碼器中捕捉輸入的豐富語義，並在解碼器中利用這些語義來逐步生成準確的輸出序列。</li>
+	</ul>
+</section>
+
+<section>
+	<h2>🧠 注意力機制 (Attention) 在三種任務中的差異</h2>
+	<ul>
 		<li>在基於 Transformer 的模型中，注意力機制在處理這三個任務時，其<b>作用對象</b>和<b>訓練權重</b>的側重點有所不同。</li>
-	<table class='std'><thead><tr>
-		<th><b>注意力差異</b></th>
-		<th><b>機器翻譯</b></th>
-		<th><b>文本摘要</b></th>
-		<th><b>問答系統</b></th>
-	</tr></thead>
-	<tbody style='font-size:70%'><tr>
-		<td><b>核心注意力</b></td>
-		<td><b>編碼器-解碼器注意力 (Cross-Attention)</b>：解碼器在生成目標詞時，<b>關注</b>源語言編碼器輸出中的<b>對應詞</b>。</td>
-		<td><b>自我注意力 (Self-Attention)</b>：在編碼器中理解全文語義。<b>交叉注意力</b>：解碼器關注<b>輸入文本中最重要的句子或短語</b>。</td>
-		<td><b>自我注意力</b>：強烈依賴編碼器中的<b>自我注意力</b>來建立問題與上下文之間的複雜關係。</td>
-	</tr><tr>
-		<td><b>訓練權重重點</b></td>
-		<td><b>對齊 (Alignment)</b>：訓練模型學習兩種語言之間<b>詞彙和語法結構的精確對應關係</b>。</td>
-		<td><b>權重分配 (Salience)</b>：訓練模型給予輸入文本中<b>關鍵信息（主旨、關鍵句）更高的權重</b>。</td>
-		<td><b>相關性與邊界 (Relevance &amp; Boundary)</b>：訓練模型準確識別上下文中與<b>問題最相關的詞彙序列</b>的<b>起始與結束邊界</b>。</td>
-	</tr><tr>
-		<td><b>檢索作用</b></td>
-		<td><b>跨語言詞彙和短語的對應檢索</b>。</td>
-		<td><b>檢索/提取</b>文本中<b>最能代表全文核心主題的句子或概念</b>。</td>
-		<td><b>檢索</b>上下文 (Context) 中與 Question 語義最<b>匹配</b>的<b>文本跨度 (Span)</b> 或信息。</td>
-	</tr></tbody></table>
-	</ul></li>
-
-	<li><h3>額外說明：</h3><ol>
+		<table class='std'><thead><tr>
+			<th><b>注意力差異</b></th>
+			<th><b>機器翻譯</b></th>
+			<th><b>文本摘要</b></th>
+			<th><b>問答系統</b></th>
+		</tr></thead>
+		<tbody style='font-size:70%'><tr>
+			<td><b>核心注意力</b></td>
+			<td><b>編碼器-解碼器注意力 (Cross-Attention)</b>：解碼器在生成目標詞時，<b>關注</b>源語言編碼器輸出中的<b>對應詞</b>。</td>
+			<td><b>自我注意力 (Self-Attention)</b>：在編碼器中理解全文語義。<b>交叉注意力</b>：解碼器關注<b>輸入文本中最重要的句子或短語</b>。</td>
+			<td><b>自我注意力</b>：強烈依賴編碼器中的<b>自我注意力</b>來建立問題與上下文之間的複雜關係。</td>
+		</tr><tr>
+			<td><b>訓練權重重點</b></td>
+			<td><b>對齊 (Alignment)</b>：訓練模型學習兩種語言之間<b>詞彙和語法結構的精確對應關係</b>。</td>
+			<td><b>權重分配 (Salience)</b>：訓練模型給予輸入文本中<b>關鍵信息（主旨、關鍵句）更高的權重</b>。</td>
+			<td><b>相關性與邊界 (Relevance &amp; Boundary)</b>：訓練模型準確識別上下文中與<b>問題最相關的詞彙序列</b>的<b>起始與結束邊界</b>。</td>
+		</tr><tr>
+			<td><b>檢索作用</b></td>
+			<td><b>跨語言詞彙和短語的對應檢索</b>。</td>
+			<td><b>檢索/提取</b>文本中<b>最能代表全文核心主題的句子或概念</b>。</td>
+			<td><b>檢索</b>上下文 (Context) 中與 Question 語義最<b>匹配</b>的<b>文本跨度 (Span)</b> 或信息。</td>
+		</tr></tbody></table>
 		<li><b>交叉注意力 (Cross-Attention) 的意義：</b><ul>
 			<li><b>翻譯：</b> 確保翻譯的精準度，例如：解碼器生成「dog」時，必須確保編碼器注意到了源文本中的「狗」。</li>
 			<li><b>摘要：</b> 確保摘要內容忠於原文主旨。模型生成摘要詞時，會回頭「看」原文，確認信息來源。</li>
@@ -156,13 +228,12 @@
 			<li><b>摘要：</b> 檢索是<b>主題信息</b>的篩選和提取（尤其在抽取式摘要中）。</li>
 			<li><b>問答：</b> 檢索是最顯式的。在<b>抽取式 QA</b> 中，模型直接「檢索」並指出答案的具體位置；在 <b>RAG (Retrieval-Augmented Generation)</b> 模型中，檢索指的是從海量知識庫中提取<b>相關文檔</b>。</li>
 		</ul></li>
-	</ol></li>
-	<li>總而言之，雖然三種任務都使用了注意力機制，但<ul>
-		<li><b>翻譯</b>側重於<b>對齊</b>；</li>
-		<li><b>摘要</b>側重於<b>壓縮和重要性篩選</b>；而</li>
-		<li><b>問答</b>側重於<b>精確的相關性檢索與定位</b>。</li>
-	</ul></li>
-</ul>
+		<li>雖然三種任務都使用了注意力機制，但<ul>
+			<li><b>翻譯</b>側重於<b>對齊</b>；</li>
+			<li><b>摘要</b>側重於<b>壓縮和重要性篩選</b>；而</li>
+			<li><b>問答</b>側重於<b>精確的相關性檢索與定位</b>。</li>
+		</ul>
+	</ul>
 </section>
 
 <section><h2>溫度 Temperature</h2>
@@ -373,131 +444,6 @@
 		<td>專注於<b>「從表格和文本中找出答案」</b>，目標是回答複雜問題。它要求模型不僅要理解表格，還要結合表格內容與周圍的文本進行多步、跨文件的邏輯推理。</td>
 	</tr></tbody>
 </table>
-</section>
-
-<section>
-	<h2>主流大語言模型服務</h2>
-	<ul>
-		<li><h4>GPT 系列 &rArr; Open AI</h4><ul>
-			<li><b>特色：</b> 領先的通用大型語言模型，多模態能力（文字、圖像、音訊）、強化推理／編碼能力。 <a href="https://zapier.com/blog/openai-models/?utm_source=chatgpt.com">Zapier+2OpenAI Platform+2</a></li>
-			<li><b>版本：</b> GPT-5（2025年8月推出）<a href="https://en.wikipedia.org/wiki/GPT-4.5?utm_source=chatgpt.com">Wikipedia+2CBS News+2</a></li>
-			<li><b>商業模式：</b> API 收費、訂閱制（如 ChatGPT Plus／Business／Enterprise）、按 token／用途計費。 <a href="https://platform.openai.com/docs/models?utm_source=chatgpt.com">OpenAI Platform+1</a></li>
-		</ul></li>
-		<li><h4>Claude 系列 &rArr; Anthropic</h4><ul>
-			<li><b>特色：</b> 強調「安全、可控、企業／專業用途」的大型語言模型；在長流程任務、編碼、理論推理上提升明顯。 <a href="https://www.anthropic.com/claude/sonnet?utm_source=chatgpt.com">Anthropic+1</a></li>
-			<li><b>版本：</b> Claude Sonnet 4.5（2025年9月推出）<a href="https://www.anthropic.com/news/claude-sonnet-4-5?utm_source=chatgpt.com">Anthropic+1</a></li>
-			<li><b>商業模式：</b> API ／ 企業方案；按 token 計費；可打造 agent、整合工具。 <a href="https://www.anthropic.com/claude/sonnet?utm_source=chatgpt.com">Anthropic+1</a></li>
-		</ul></li>
-		<li><h4>Gemini 系列 &rArr; Google</h4><ul>
-			<li><b>特色：</b> 面向企業級應用的通用 AI 平台，結合多模態、長上下文、雲端整合（與 Google Cloud／Workspace 等）。 <a href="https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise?utm_source=chatgpt.com">Google Cloud+1</a></li>
-			<li><b>版本：</b> Gemini 2.5 Pro（或以 "2.5" 版本為目前主力）<a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/gemini/2-5-pro?utm_source=chatgpt.com">Google Cloud Documentation+1</a></li>
-			<li><b>商業模式：</b> 雲端平台模式（如 Google Cloud 的「Generative AI on Vertex AI」）、訂閱制／企業合約。 <a href="https://cloud.google.com/ai/llms?utm_source=chatgpt.com">Google Cloud+1</a></li>
-		</ul></li>
-		<li><h4>Azure OpenAI 服務 &rArr; Microsoft</h4><ul>
-			<li><b>特色：</b> 將 OpenAI 模型整合至 Azure 雲端服務，為企業提供雲端部署、監控、安全合規環境。 <a href="https://botpenguin.com/blogs/top-best-llm-as-a-service-providers?utm_source=chatgpt.com">BotPenguin+1</a></li>
-			<li><b>版本：</b> 同 OpenAI 最新版本（如 GPT-5）視授權而定</li>
-			<li><b>商業模式：</b> 雲服務／訂閱模式＋按使用量付費；企業合約為主。</li>
-		</ul></li>
-		<li><h4>Hugging Face Inference Providers &rArr; Hugging Face（美國/全球）</h4><ul>
-			<li><b>特色：</b> 提供統一入口整合多家推理服務，支援多模型切換。<a href="https://huggingface.co/inference/get-started?utm_source=chatgpt.com">Hugging Face+1</a></li>
-			<li><b>版本：</b> 主力為其平台上各模型，例如開放社群模型＋商用端點 “Inference Endpoints”。<a href="https://huggingface.co/docs/inference-endpoints/en/index?utm_source=chatgpt.com">Hugging Face</a></li>
-			<li><b>商業模式：</b> 模型託管＋API存取＋可自部署（云端或自地端）付費模式。<a href="https://huggingface.co/pricing?utm_source=chatgpt.com">Hugging Face+1</a></li>
-		</ul></li>
-		<li><h4>Mistral AI &rArr; Mistral AI（法國）</h4><ul>
-			<li><b>特色：</b> 歐洲本地化強、主打法規遵從與數據主權，提供開源與商用模型。<a href="https://mistral.ai/?utm_source=chatgpt.com">promptfoo.dev+3Mistral AI+3Wikipedia+3</a></li>
-			<li><b>版本：</b> 主力模型如 “Mistral Small 3.1”、“Mistral Medium 3”、推理專用 “Magistral Small／Medium”。<a href="https://en.wikipedia.org/wiki/Mistral_AI?utm_source=chatgpt.com">Wikipedia+1</a></li>
-			<li><b>商業模式：</b> 提供 API／模型訂閱、企業版定制、可部署於雲或內部系統。<a href="https://mistral.ai/?utm_source=chatgpt.com">Mistral AI+1</a></li>
-		</ul></li>
-		<li><h4>OpenEuroLLM Initiative &rArr; OpenEuroLLM（歐洲）</h4><ul>
-			<li><b>特色：</b> 歐洲語言／文化多樣性、大規模開源模型倡議；強調透明、合規。<a href="https://openeurollm.eu/?utm_source=chatgpt.com">openeurollm.eu+1</a></li>
-			<li><b>版本：</b> 主力為開源系列模型，用於歐洲語言與場景（版本未明確商用號）</li>
-			<li><b>商業模式：</b> 模型／資料開放，可能以研究／商業授權形式轉為服務。</li>
-		</ul></li>
-		<li><h4>DeepSeek &rArr; DeepSeek AI（中國）</h4><ul>
-			<li><b>特色：</b> 中國本土大型語言模型開放／商用雙路並進；競爭力強、價格激烈。<a href="https://www.secondtalent.com/resources/chinese-open-source-llms-ai-leaders/?utm_source=chatgpt.com">Le Monde.fr+3Second Talent+3Medium+3</a></li>
-			<li><b>版本：</b> 主要模型如 “DeepSeek-V3” 系列。<a href="https://www.secondtalent.com/resources/chinese-open-source-llms-ai-leaders/?utm_source=chatgpt.com">Second Talent+1</a></li>
-			<li><b>商業模式：</b> API 付費模式、開源權重＋商用授權。<a href="https://www.lemonde.fr/pixels/article/2025/01/28/deepseek-la-reponse-chinoise-a-chatgpt-expliquee-en-six-questions_6520488_4408996.html?utm_source=chatgpt.com">Le Monde.fr+1</a></li>
-		</ul></li>
-		<li><h4>智谱 AI &rArr; 智谱 AI（中國）</h4><ul>
-			<li><b>特色：</b> 面向中國通用大模型平台，支援多模態與行業場景。<a href="https://bigmodel.cn/?utm_source=chatgpt.com">bigmodel.cn</a></li>
-			<li><b>版本：</b> 最新模型未明確公開版本號（平台自研多款模型）</li>
-			<li><b>商業模式：</b> 提供大模型平台服務、API 接入、行業定制。</li>
-		</ul></li>
-		<li>備註說明<ul>
-			<li>上述版本資訊為「目前最新可公開知曉」版本，實際企業授權或產品版本可能略有差異。</li>
-			<li>商業模式主要為「API＋雲服務＋訂閱／按使用量計費」是主流走向。</li>
-			<li>在選用時，建議關注：上下文視窗長度、模型多模態能力（文字＋圖像＋音訊）、自訂化／工具整合能力、合規與資料安全、成本結構。</li>
-			<li>在選服務時，請特別留意「資料主權／地區法規合規性」（如歐盟 GDPR、中國資料安全法）——例如歐洲的 OpenEuroLLM 就強調合規性。</li>
-			<li>若需求為「可切換模型／開源模型導入」可考慮 Hugging Face Inference Providers 或 Together AI 這類平台。</li>
-			<li>若企業級、需要內部部署或高安全／高延展性，歐洲或本地模型提供者（如 Mistral AI）或可部署於私有雲／內網是優選。</li>
-		</ul></li>
-	</ul>
-</section>
-
-<section>
-	<h2>🚀 Chat GPT Models</h2>
-	<ul>
-		<li><a href="https://chatgpt.com">https://chatgpt.com</a></li>
-		<li>GPT-1 (約 2018 年)<ul>
-			<li>首次大規模使用 Transformer 作為語言模型，預訓練 + 微調</li>
-		</ul></li>
-		<li>GPT-2 (約 2019 年)<ul>
-			<li>模型規模大幅提升、文本生成能力強化</li>
-			<li>改進自 GPT-1</li>
-		</ul></li>
-		<li>GPT-3 (約 2020 年)<ul>
-			<li>更大規模參數、支援 few-shot 學習</li>
-			<li>改進自 GPT-2</li>
-		</ul></li>
-		<li>GPT-3.5 / ChatGPT 初期版本 (約 2022 年底／2023 初)<ul>
-			<li>在 GPT-3 基礎上透過人類反饋（RLHF）改善對話體驗</li>
-			<li>改進自 GPT-3</li>
-		</ul></li>
-		<li>GPT-4 (發布於 2023 03月)<ul>
-			<li>在語言理解、推理、多模態（圖像+文字）上跳躍</li>
-			<li>改進自 GPT-3.5</li>
-		</ul></li>
-		<li>GPT-4o / Omni (發布於 2024 05月)<ul>
-			<li>全模態（文字、圖像、音頻）支援，更強交互能力</li>
-			<li>分支自 GPT-4 系列（即為 GPT-4 的更新/變體） <a href="https://en.wikipedia.org/wiki/GPT-4o?utm_source=chatgpt.com">Wikipedia+2Wikipedia+2</a></li>
-		</ul></li>
-		<li>GPT-4.5 (發布於 2025 02月/ 研究預覽)<ul>
-			<li>更大規模與知識庫擴充、偏向「大而通用」</li>
-			<li>擴展自 GPT-4 （並行於 4o／4.1） <a href="https://en.wikipedia.org/wiki/GPT-4.5?utm_source=chatgpt.com">Wikipedia+1</a></li>
-		</ul></li>
-		<li>GPT-4.1 (發布於 2025 04月)<ul>
-			<li>聚焦於編碼、長上下文處理（最多 1 百萬 token）與指令遵從能力</li>
-			<li>改進自 GPT-4o ／替代 GPT-4.5 API 版本 <a href="https://openai.com/index/gpt-4-1/?utm_source=chatgpt.com">OpenAI+2Medium+2</a></li>
-		</ul></li>
-		<li>GPT-5 (發布於 2025 08月)<ul>
-			<li>最新旗艦版本，整合跨模態、多任務、個性化與工具鏈接能力</li>
-			<li>改進自 此前 所有 （繼承 4.1／4.5／4o） <a href="https://en.wikipedia.org/wiki/GPT-5?utm_source=chatgpt.com">Wikipedia+1</a></li>
-		</ul></li>
-	</ul>
-</section>
-
-<section>
-	<h2>🚀 Gemini 模型版本演進與特色</h2>
-	<ul>
-		<li>Gemini 模型承繼自 Google 的 <b>PaLM 2</b> 模型，並在技術上實現了多模態（Multimodality）、更高效率的架構以及超長上下文窗口等重大突破。</li>
-		<li>Gemini 1.0 [Ultra / Pro / Nano] &lArr; PaLM 2<ul>
-			<li><b>原生多模態</b>：首次「從頭開始」設計的多模態模型，能理解並處理文本、圖片、音訊、影片和程式碼。 <b>三種規模</b>：Ultra (最大/最強)、Pro (中型/通用)、Nano (最小/設備端)。</li>
-		</ul></li>
-		<li>Gemini 1.5 [Pro / Flash] &lArr; Gemini 1.0<ul>
-			<li><b>超大上下文窗口</b>：上下文長度可達 100 萬 tokens (百萬 token)，能處理數百頁文件或數萬行程式碼。 <b>Mixture-of-Experts (MoE) 架構</b>：提高模型的效率、速度和效能。</li>
-		</ul></li>
-		<li>Gemini 2.0 [Pro / Flash / Flash-Lite] &lArr; Gemini 1.5<ul>
-			<li><b>進化為 Agentic AI</b> (代理式智慧)：不只是回答問題，還能執行任務、調用工具、進行圖像與語音生成。 <b>強化多模態推理</b>：更深入的跨模態理解與生成能力。</li>
-		</ul></li>
-		<li>Gemini 2.5 [Pro / Flash / Flash-Lite] &lArr; Gemini 2.0<ul>
-			<li><b>內建思考流程與多步推理</b>：推理能力和程式邏輯更強，能夠「先想一想再回答」，邏輯更縝密。 <b>跨模態整合更成熟</b>：更精準地理解與回應各種輸入，圖像解讀能力提升。</li>
-		</ul></li>
-		<li>備註：<ul>
-			<li><b>多模態 (Multimodality)</b>：指模型可以同時理解、操作和結合不同類型的資料，例如文字、圖像、音訊和影片。</li>
-			<li><b>上下文窗口 (Context Window)</b>：指模型在單次對話或任務中可以「記住」和處理的資訊量，長度以 tokens (詞元) 計算。</li>
-			<li><b>Agentic AI (代理式智慧)</b>：指 AI 不僅僅是問答工具，更能作為一個智能代理人，主動規劃、執行複雜的任務並調用外部工具。</li>
-		</ul></li>
-	</ul>
 </section>
 
 <section>
