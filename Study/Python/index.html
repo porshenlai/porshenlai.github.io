@@ -20,7 +20,7 @@
 	</div>
 </section>
 
-<section data-xl='import:Music_CodeAndData.html'><h2>(音樂) 計算邏輯-資料與程序</h2></section>
+<section data-xl='import:/Music/資料與程序.html'><h2>♫ 計算邏輯-資料與程序</h2></section>
 
 <section class='page'>
 	<style>
@@ -125,154 +125,100 @@ print(f"我要買 {買幾顆:2s} 顆蘋果")</pre>
 	</tr></table>
 </section>
 
-<section class='page col'>
-	<h2 style='width:100%;text-align:center;'>
-		<a href='Expression.html'>運算式 Expression</a>
-	</h2>
-	<div class="fill frame"><ul>
+<section>
+	<h2><a href='Expression.html'>運算式 Expression</a></h2>
+	<ul class='zcs2'>
 		<li>計算運算式 Arithmetic Expression<ul>
+			<li data-x='code'>y = ax + b</li>
 			<li><b>目的:</b> 使用算數運算元 (例如:+, -, *, /) 對數值進行運算並產出結果的數值。</li>
 			<li><b>範例:</b> 10 + 2 得到 12。</li>
 			<li><b>規則:</b> 根據運算子的優先順序由左至右依序計算數值。</li>
 		</ul></li>
 		<li>比較運算式 Comparison Expression<ul>
+			<li  data-x='code'>真或假 = y &lt; ax + b</li>
 			<li><b>目的:</b> 使用比較運算元 (例如:&gt;, &lt;, 或 =)，檢查數值或運算式輸出的關係。</li>
 			<li><b>範例:</b> 因為 12 大於 8，所以 10 + 2 &gt; 7 + 1 為真 (1)。</li>
 			<li><b>規則:</b> 根據運算子的優先順序由左至右依序套用後產生一個邏輯狀態值 (真 True/假 False)。</li>
 		</ul></li>
-	</ul></div>
+	</ul>
 </section>
 
-<section class='page col'>
-	<h2 style='width:100%;text-align:center;'>
-		<a href='FlowControl.html'>流程控制 Flow Control</a>
-	</h2>
-	<div class="fill frame"><ul>
-		<li>條件分支 Conditional Branch<div class='ar'>
-			<style>
-				[data-id="IfTable"] { text-align:left; margin:auto; border:0; }
-				[data-id="IfTable"] td { border-bottom:1px solid black; padding:0px 6px; }
-				[data-step] div { display:none; }
-				[data-step="0"] .s0, [data-step="1"] .s1, [data-step="2"] .s2,
-				[data-step="3"] .s3, [data-step="4"] .s4 { display:inline; }
-			</style>
-			<table data-id='IfTable' data-step='0' width='90%'><tbody><tr>
-				<td></td>
-				<td><div class='s0 s1 s2'>如果</div>
-					<div class='s3'>if</div>
-					<div class='s4'>if</div></td>
-				<td><div class='s0 s1 s2'>帶超過一百元</div>
-					<div class='s3'>having more than 100 dollars</div>
-					<div class='s4'>dollars &gt;= 100</div></td>
-				<td><div class='s0 s1 s2'>就</div>
-					<div class='s3'>then</div>
-					<div class='s4'>:</div></td>
-				<td><div class='s0 s1 s2'>買便當</div>
-					<div class='s3'>buy a bento</div>
-					<div class='s4'>buy (Bento)</td>
-			</tr><tr>
-				<td><div class='s2'>不然</div>
-					<div class='s3'>else</div>
-					<div class='s4' colspan='2'>elif</div></td>
-				<td><div class='s2'>如果</div>
-					<div class='s3'>if</div></td>
-				<td><div class='s2'>帶超過二十元</div>
-					<div class='s3'>having more than 20 dollars</div>
-					<div class='s4'>dollars &gt;= 20</div></td>
-				<td><div class='s2'>就</div>
-					<div class='s3'>then</div>
-					<div class='s4'>:</div></td>
-				<td><div class='s2'>買饅頭</div>
-					<div class='s3'>buy a Mento</div>
-					<div class='s4'>buy (Mento)</div></td>
-			</tr><tr>
-				<td><div class='s1 s2'>不然</div>
-					<div class='s3'>else</div>
-					<div class='s4'>else</div></td>
-				<td></td><td></td>
-				<td><div class='s1 s2'>就</div>
-					<div class='s3'>then</div>
-					<div class='s4'>:</div></td>
-				<td><div class='s1 s2'>找飲水機</div>
-					<div class='s3'>find Fountain</div>
-					<div class='s4'>find (Fountain)</td>
-			</tr></tbody></table>
-			<select onchange='this.parentNode.querySelector("table").dataset.step=this.value'>
-				<option value='0'>if</option>
-				<option value='1'>if ... else ...</option>
-				<option value='2'>if ... elif ... else ...</option>
-				<option value='3'>English</option>
-				<option value='4'>Python</option>
-			</select>
-		</div></li>
-		<li>迴圈 Loop<div>
-			<table border='1' cellspacing='1' align='center' width='90%'>
-			<tbody style='font-size:70%'><tr>
-				<th>for</th>
-				<th>while</th>
-			</tr><tr>
-				<td>證照通過<b class='blue'>名單</b><b class='green'>中</b>的<b class='brown'>同學</b>，<br/>請<b class='brown del'>同學</b><b class='red'>盡快提出申請</b>。</td>
-				<td><b class='green'>通過</b><b class='blue'>證照考試</b>的<b class='brown'>同學</b>，<br/>請<b class='brown del'>同學</b><b class='red'>儘快提出申請</b>。</td>
-			</tr><tr>
-				<td valign='top'>For each <b class='brown'>student</b> in the qualified <b class='blue'>list</b>,<br/>
-					please <b class='red'>apply as soon as possible</b>.</td>
-				<td valign='top'><b class='brown'>Students</b> who <b class='green'>pass</b> the <b class='blue'>certificate test</b>,<br/>
-					please <b class='red'>apply as soon as possible</b>.</td>
-			</tr><tr>
-				<td valign='top'>for <b class='brown'>student</b> <b class='green'>in</b> <b class='blue'>list</b> :<div style='padding-left:32px;'><b class='red'><b class='brown'>student</b>.apply()</b></div></td>
-				<td valign='top'>while <b class='brown'>student</b>.score <b class='green'>&gt; <b class='blue'>700</b></b> :<div style='padding-left:32px;'><b class='red'><b class='brown'>student</b>.apply()</b></div></td>
-			</tr></tbody></table>
-		</div></li>
-	</ul></div>
+<section>
+	<h2><a href='FlowControl.html'>流程控制 Flow Control</a></h2>
+	<ul data-x='math' class='zcs2'>
+		<li><h3>Condition 條件式</h3><ul>
+			<li><b>不連續函數</b><table><tbody>
+				<tr><th rowspan='2' valign='middle'>y = </th>
+					<th rowspan='2' style='font-size:160%;'>
+						<div style='display:inline-block;transform:scaleY(2);transform-origin:center;'>{</div>
+					</th>
+					<td>$0.999*x$</td>
+					<td style='padding-left:2em'>if $deg &gt;= 0$</td>
+				</tr><tr>
+					<td>$0.917*x$</td>
+					<td style='padding-left:2em'>else</td>
+				</tr>
+			</tbody></table><div data-x='code'>
+y = 0.999*x	if deg &gt;= 0 else 0.917*x
+			</div></li>
+		</ul></li>
+		<li><h3>Loop 遞迴</h3><div><table><tbody>
+			<tr><th rowspan='3' valign='middle'>Fibonacci Series = </th>
+				<th rowspan='3' style='font-size:160%;'>
+					<div style='display:inline-block;transform:scaleY(3);transform-origin:center;'>{</div>
+				</th>
+				<td>$F_0 = 0$</td></tr>
+			<tr><td>$F_1 = 1$</td></tr>
+			<tr><td>$F_n = F_{n-1} + F_{n-2}$</td></tr>
+		</tbody></table><div data-x='code'>
+def fib (ub=100) :
+	s = [0,1]
+	while s[-2] + s[-1] &lt; ub :
+		s.append(s[-2]+s[-1])
+	return s
+
+print(fib(1000))
+		</div></div></li>
+	</ul>
 </section>
 
-<section class='page col'>
-	<h2 style='width:100%;text-align:center;'>
-		<a href='DataStructure.html'>資料結構 Data Structure</a>
-	</h2>
-	<div class="fill frame"><ul>
-		<li>元組 Tuple<ul>
-			<li>致理科技大學位置 = (緯度,經度) = ("25°01N", "121°27E")</li>
-			<li>3D 座標軸 = (X,Y,Z) = (3,4,5);
+<section>
+	<h2><a href='DataStructure.html'>資料結構 Data Structure</a></h2>
+	<ul class='zcs'>
+		<li><h3>Tuple 元組<br/>Dictionary 字典</h3><ul>
+			<li>向量 -&gt; 空間 (Geometry)</li>
+			<li> -&gt; 分類 (Classification)</li>
+			<li> -&gt; 叢集 (Clustering)</li>
 		</ul></li>
-		<li>串列 List<ul>
-			<li>第一組同學的數學成績 = [95, 100, 89, 93, 95, 90]</li>
-			<li>本周每日伙食費 = [65, 0, 95, 95, 0, 300, 200]</li>
+		<li><h3>List 序列</h3><ul>
+			<li>數列</li>
+			<li> -&gt; 廻歸 (Regression)</li>
 		</ul></li>
-		<li>集合 Set<ul>
-			<li>第一組的成員 = {"張山","李嗣","周武","趙依","吳起","王霸"}</li>
-			<li>不用上課的班級 = {"X班","Y班","Z班"}</li>
+		<li><h3>Set 集合</h3><ul>
+			<li>集合 -&gt; 機率 -&gt; 統計</li>
+			<li> -&gt; 生成式AI (GAI)</li>
 		</ul></li>
-		<li>字典 Dictionary<ul>
-			<li><div>成績單 = {<div class='indent'>"數學":100,<br/>"英文":100,<br/>"國語":100,<br/>"Python文":100</div>}</div></li>
-			<li><div>申請單 = {<div class='indent'>"姓名":"趙依",<br/>"電話":"0987654321",<br/>"共同申請人":[<div class='indent'>"錢孫",<br/>"李周",<br/>"吳鄭"</div>]</div>}</div></li>
-		</ul></li>
-	</ul></div>
+	</ul>
 </section>
 
-<section class='page col'>
-	<h2 style='width:100%;text-align:center;'>
-		<a href='CodeStructure.html'>程式架構 Code Structure</a>
-	</h2>
-	<div class="fill frame"><ul>
-		<li>子程序 Subroutine</li>
-		<li>函式 Function</li>
-		<li>類別 Class</li>
-		<li>模組 Module</li>
-	</ul></div>
+<section>
+	<h2><a href='CodeStructure.html'>程式架構 Code Structure</a></h2>
+	<ul class='zcs'>
+		<li><h3>函式 Function</h3></li>
+		<li><h3>類別 Class</h3></li>
+		<li><h3>模組 Module</h3></li>
+	</ul>
 </section>
 
-<section class='page col'>
-	<h2 style='width:100%;text-align:center;'>
-		<a href='InputOutput.html'>輸入/輸出 Input/Output</a>
-	</h2>
-	<div class="fill frame"><ul>
+<section>
+	<h2><a href='InputOutput.html'>輸入/輸出 Input/Output</a></h2>
+	<ul>
 		<li>終端機 Console</li>
 		<li>檔案系統 File System</li>
 		<li>圖形界面 Graphics Context</li>
 		<li>網路 Networking</li>
 		<li>GPIO: General Purpose Input/Output</li>
-	</ul></div>
+	</ul>
 </section>
 
 </body>
