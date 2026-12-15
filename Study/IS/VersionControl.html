@@ -3,47 +3,210 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script src="/App/slide.js"></script>
-<style>
-	li[onclick] { cursor:pointer;color:blue;text-decoration:underline; }
-</style>
-<script>
-	function op(url,type) {
-		console.log(url,type);
-		if (!type)
-			type=url.endsWith(".txt") ? "txt" : "unknown";
-		switch (type) {
-		case "txt": case "html": case "js": case "py":
-			url="/App/textview.html?url="+url+"&base="+location;
-			window.open(url);
-			break;
-		}
-	}
-</script>
+<script src="/App/page.js"></script>
 </head>
+<base target='_blank'></base>
 <body><div id="content">
 
-<style>
-.B { font-weight:bolder; color:darkblue; }
-.C { color:darkgreen; }
-.F { overflow:auto; }
-</style>
-
-<section class="slide" style="display:flex;flex-flow:column;justify-content:space-between;">
-	<div></div>
-	<div>
-		<h1 class="title">大語言模型遇到版本控制 / Git-LLM</h1>
-		<div class="subtitle">How to use Git-Hub to manage the programs created by LLM</div>
-	</div>
-	<div>
-		<p class="meta" style="border:1px solid silver;border-radius:8px;padding:16px;">
-			<b>Lecturer:</b> <i>Porshen Lai</i> <a href="mailto:porshenlai@gm.chihlee.edu.tw">✉</a>
-			<i style="float:right">2025, Winter</i><br/>
-			Department of Finance, Chihlee University of Technology
-		</p>
+<section class='page col'>
+	<div class='h1 ac' style='margin-bottom:1em'>版本控制<br/>Version Control</div>
+	<div class="frame">
+		<div>😊 <a href="mailto:porshenlai@gm.chihlee.edu.tw">Porshen Lai</a></div>
+		<div>🎓 Department of Finance,</div>
+		<div>🏫 Chihlee University of Technology</div>
+		<div>🕑 2026, Winter</div>
 	</div>
 </section>
 
+<section>
+	<h2><a href='https://suno.com/s/oWgdjmwrtmItSaa6'>♫ PDCA</a></h2>
+	<pre>
+[Intro]
+(Tense electric guitar riff with a fast, pulsing drum beat)
+
+[Verse 1 - VUCA 時代]
+易變的局勢（Volatility），讓人措手不及
+不確定的未來（Uncertainty），讓決策陷入難題
+複雜的因素（Complexity），讓分析寸步難行
+模糊的現實（Ambiguity），世界變得難以理解
+VUCA 的浪潮襲來，處處充滿挑戰！
+
+[Verse 2 - BANI 世界]
+脆弱的系統（Brittle），可能在一夕間崩解
+資訊爆炸的世界，讓焦慮（Anxious）填滿心靈
+非線性的因果（Non-linear），付出與回報不成正比
+難以理解的現象（Incomprehensible），荒誕地在眼前上演！
+
+[Pre-Chorus - 5D 應對心態]
+(Drum roll crescendos, bassline swelling up)
+用好奇心（Curiosity）去傾聽（Listen）
+用開放的心（Open Mind）去包容理解（Understanding）
+溝通、傾聽、回顧、反思與調整
+堅定的意志，點亮迷霧中的方向！
+
+[Chorus - PDCA 與敏捷力量]
+(Full band kicks in, powerful &amp; triumphant)
+PDCA 敏捷循環，周而復始永不停止！
+Plan, Do, Check, Act，持續改善衝破未知！
+不畏懼世界的變動，不恐懼不確定的未來！
+變動讓世界更精彩，敏捷讓生命更有價值！
+
+[Guitar Solo]
+(Driving, energetic electric guitar solo)
+
+[Chorus]
+(Maximum energy)
+PDCA 敏捷循環，周而復始永不停止！
+Plan, Do, Check, Act，持續改善衝破未知！
+不畏懼世界的變動，不恐懼不確定的未來！
+變動讓世界更精彩，敏捷讓生命更有價值！
+
+[Outro]
+(Music slows down slightly, steady rhythmic guitar chords)
+溝通、反思、調整……
+PDCA 循環，讓不確定變得更精彩！
+(Final strong drum hit)
+	</pre>
+</section>
+
+<section>
+	<h2>版本控制的主從</h2>
+	<ul class='zcs2'>
+		<li><h3>客戶端</h3><ul>
+			<li><b>視窗應用程式</b>：<a href='https://git-scm.com/'>Git SCM</a></li>
+			<li>視訊介紹：<a href='https://git-scm.com/videos'>https://git-scm.com/videos</a></li>
+			<li>常用語法：<a href='https://git-scm.com/cheat-sheet'>https://git-scm.com/cheat-sheet</a></li>
+		</ul></li>
+		<li><h3>服務端</h3><ul>
+			<li><b>雲端服務</b>：<a href='https://github.com/'>GitHub</a></li>
+			<li><b>Repository</b> vs. <b>Project</b>：在 GitHub 中，儲存庫（Repository）用來存放你實際的程式碼與檔案，而專案（Project）則是用來規劃與追蹤開發該程式碼所需工作的管理工具。</li>
+			<li><b>Collaborators</b></li>
+			<li><b>Remote</b>：雲端同步空間。把本機程式備份到 GitHub，或下載隊友的程式碼。</li>
+			<li><b>Branch</b>：獨立開發路線。開發新功能、修 Bug，避免直接改壞主程式。</li>
+			<li><b>Submodule</b>：專案內的外部專案。在主專案中引用共用的函式庫或第三方套件。</li>
+		</ul></li>
+	</ul>
+</section>
+
+<section>
+	<h2>Areas</h2>
+	<div data-style='bg:contain:https://git-scm.com/book/zh-tw/v2/images/areas.png' style='width:100%;height:80vh;'></div>
+</section>
+
+<section>
+	<h2>Life Cycle</h2>
+	<div data-style='bg:contain:https://git-scm.com/book/zh-tw/v2/images/lifecycle.png' style='width:100%;height:80vh;'></div>
+</section>
+
+<section>
+	<h2>使用者故事 User Story</h2>
+	<ul>
+		<li><h3>以使用者為中心（User-Centric Focus）</h3><ul>
+			<li>透過「身為［某類使用者］，我想要［某項功能］，以便［達成某種價值］」的句型，強迫團隊跳脫純技術或功能清單的思維，始終站在真實使用者的痛點與目標出發。</li>
+		</ul></li>
+		<li><h3>促進跨部門溝通與共識（Shared Understanding）</h3><ul>
+			<li>使用淺顯易懂的日常語言撰寫，讓產品經理（PM）、UI/UX 設計師、工程師與利害關係人都能用同一套語言討論，大幅減少認知落差。</li>
+		</ul></li>
+		<li><h3>聚焦「價值」而非「實作細節」（Focus on Value over Solution）</h3><ul>
+			<li>User Story 強調「為什麼要做（Why）」與「想達成什麼（What）」，保留「怎麼做（How）」的彈性，讓設計師與工程師能發揮專業，找出最佳解決方案。</li>
+		</ul></li>
+		<li><h3>協助優先級排序與範圍控管（Prioritization &amp; Scope Management）</h3><ul>
+			<li>將龐大的系統拆解成獨立的小型價值單位，方便團隊依據商業價值與開發成本排序（如制定 MVP 最小可行性產品），避免資源浪費在低價值功能上。</li>
+		</ul></li>
+		<li><h3>定義明確的驗收標準（Clear Acceptance Criteria）</h3><ul>
+			<li>每個 User Story 都會搭配具體的驗收條件（AC），作為設計走查、功能測試與專案交付的客觀依據，確保產出符合預期。</li>
+		</ul></li>
+		<li><h3>支持敏捷迭代與快速驗證（Agile Iteration）</h3><ul>
+			<li>短小精悍的結構非常適合敏捷開發（Agile/Scrum），讓團隊能以小步快跑的方式持續交付可用功能，並根據真實用戶回饋快速調整方向。</li>
+		</ul></li>
+	</ul>
+</section>
+
+<section>
+	<h2>User Story 模擬任務</h2>
+	<ul>
+		<li><b>情境設定</b>：你們是一組新創 FinTech 團隊，正準備開發一款解決現代人理財痛點的 App。</li>
+		<li><b>輪流扮演規則</b>：每位同學輪流抽一張「使用者角色卡」，用第一人稱說出自己的生活煩惱，再由團隊共同將其轉化為標準的 User Story 與 驗收標準。</li>
+		<li><h3>情境一：無痛儲蓄與消費控管（目標客群：大學生／新鮮人）</h3><ul>
+			<li>角色設定（同學 A 扮演）：我是剛領零用錢或剛出社會的「月光族大學生」，每次網購或買手搖飲都覺得沒花多少錢，但月底看戶頭才發現錢全不見了，想存錢卻總是半途而廢。</li>
+			<li>團隊產出的 <b>User Story</b>：身為一位容易衝動消費的月光族大學生，我想要在每次刷卡或行動支付時，系統自動將金額無條件進位到百元並把差額轉入秘密小金庫，以便在完全不影響日常消費習慣的情況下，不知不覺存下一筆旅遊基金。</li>
+			<li><b>驗收標準（AC）</b>：<ul>
+				<li>使用者可自訂「零錢進位規則」（例如：湊滿 10 元、50 元或 100 元）。</li>
+				<li>每筆消費完成後，系統自動計算差額並轉入獨立儲蓄子帳戶。</li>
+				<li>提供「小金庫上鎖」功能，設定目標日期前提領需經過冷靜期確認。</li>
+			</ul></li>
+		</ul></li>
+		<li><h3>情境二：社交分帳與群組收款（目標客群：愛聚餐、旅遊的年輕族群）</h3><ul>
+			<li>角色設定（同學 B 扮演）：我是朋友圈裡的「聚餐主揪」，每次吃熱炒或出去玩都要先幫大家墊錢，事後還要一個個傳訊息催款、對帳，甚至有人會忘記或少轉，覺得既尷尬又麻煩。</li>
+			<li>團隊產出的 <b>User Story</b>：身為一位常幫朋友代墊聚餐費用的活動主揪，我想要拍下收據就能自動辨識品項並生成專屬分帳連結傳到群組，以便朋友點開就能直接用常用的行動支付轉帳給我，不用再手動計算與逐一催款。</li>
+			<li><b>驗收標準（AC）</b>：<ul>
+				<li>支援拍照 OCR 辨識收據金額與明細，並可勾選各自點的品項。</li>
+				<li>一鍵產生免下載 App 的網頁版分帳連結，支援常見支付工具（如 LINE Pay、街口、銀行轉帳）。</li>
+				<li>系統自動追蹤已付款與未付款名單，並可設定自動發送禮貌提醒通知。</li>
+			</ul></li>
+		</ul></li>
+		<li><h3>情境三：小額投資與財務焦慮（目標客群：理財小白／自由工作者）</h3><ul>
+			<li>角色設定（同學 C 扮演）：我是剛開始接案的「自由工作者」，每個月收入不固定，看到財經新聞一堆專有名詞就覺得投資好難、怕賠錢，所以錢全部放在活存裡被通膨吃掉。</li>
+			<li>團隊產出的 <b>User Story</b>：身為一位收入不固定且害怕虧損的理財新手，我想要用白話文選擇符合我風險承受度的投資組合，並設定在戶頭餘額超過一定金額時才自動扣款投資，以便不用天天盯盤也能安心讓閒錢抗通膨。</li>
+			<li><b>驗收標準（AC）</b>：<ul>
+				<li>提供 3 分鐘情境式問答（無專業術語），自動推薦對應的低波動投資組合。</li>
+				<li>支援「智慧觸發扣款」（例如：每月 15 號帳戶餘額大於 3 萬元時，才自動投入 3,000 元）。</li>
+				<li>儀表板以「預計可多買幾杯咖啡／幾趟旅行」等生活化指標呈現收益變化。</li>
+			</ul></li>
+		</ul></li>
+	</ul></li>
+</section>
+
+<section>
+	<h2>從「商業需求」轉化為「視覺呈現」</h2>
+	<ul>
+		<li><h3>使用者故事（User Story）— 定義「為什麼」與「做什麼」</h3><ul>
+			<li><b>目的</b>： 站在使用者的角度描述需求與價值（例如：「身為一個通勤族，我希望在離線時也能看文章，以便在捷運上打發時間」）。</li>
+			<li><b>產出</b>： 明確的功能清單與驗收標準（Acceptance Criteria）。</li>
+		</ul></li>
+		<li><h3>使用者體驗設計（UX Design）— 規劃「怎麼做」</h3><ul>
+			<li><b>目的</b>： 根據故事需求，設計最順暢的操作邏輯、資訊架構（IA）與互動流程（User Flow），確保產品「好用」。</li>
+			<li><b>產出</b>： 流程圖、線框圖（Wireframe）、互動原型（Prototype）。</li>
+		</ul></li>
+		<li><h3>使用者介面設計（UI Design）— 實現「長什麼樣子」</h3><ul>
+			<li><b>目的</b>： 將抽象的 UX 流程具象化，透過色彩、字體、圖示與排版等視覺元素，將體驗落實成可操作的畫面，確保產品「好看且直覺」。</li>
+			<li><b>產出</b>： 視覺完稿（Mockup）、設計系統（Design System）。</li>
+		</ul></li>
+	</ul>
+</section>
+
+<section>
+	<h2>UI &amp; UX</h2>
+	<ul class='zcs2'>
+		<li><h3>使用者體驗 User Experience</h3>
+		</li>
+		<li><h3>使用者介面 User Interface</h3>
+		</li>
+	</ul>
+</section>
+
+<section>
+	<h2>AI 輔助的系統開發流程</h2>
+	<ul>
+		<li><h3>0.init</h3>建立專案，設定License</li>
+		<li><h3>1</h3>與 AI 討論解決方案的選擇，並生成參考用框架範例展示文件供後續修改使用</li>
+		<li><h3>2.add</h3>決定架構，編輯空白框架檔案。包含只要函示庫的匯入會指定使用什麼工具模組的註解文句並解釋選用原因。例如﹔<ul>
+			<li>import asyncio aiohttp aiofiles 引導 AI 生成時使用特定的方式生成</li>
+			<li>預先編寫 async load_json_config(self, filename:str) : boolean 的成員方法宣告。引導 AI 設定檔的設計。</li>
+			<li>加入文件字串定義 API</li>
+			<li>於留白處簡單描述預生成的邏輯，請 AI 協助生成</li>
+		</ul></li>
+		<li><h3>3.commit</h3> 初始上傳檔案</li>
+		<li><h3>4</h3>提供程式檔案，並請 AI 按照註解文字協助調整並完成開發任務。</li>
+		<li><h3>5.commit &amp; push</h3>測試程式，除錯後 commit 並 push 至 repository 供團隊檢驗。</li>
+		<li><h3>6</h3>根據 GitHub 團隊的回饋資訊，修該文件註解與程式架構宣告，並撰寫新的修改需求說明。</li>
+		<li><h3>7.commit</h3> 紀錄新一次修改的指示歷程。</li>
+		<li><h3>8.</h3> 提供程式檔案，並請 AI 按照註解文字協助調整並完成修正任務。</li>
+		<li><h3>敏捷循環</h3> 反覆 5-8 推動敏捷循環。</li>
+	</ul>
+</section>
+
+<!--
 <section>
 	<h2>課程目標與核心概念</h2>
 	<ul>
@@ -383,5 +546,6 @@
 		</div>
 	</div>
 </section>
+-->
 
 </div></body></html>
