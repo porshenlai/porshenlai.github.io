@@ -11,23 +11,26 @@
 <body style='opacity:0'>
 
 <section class='page col'>
-	<div class='h1 ac' style='margin-bottom:1em'>LLM 模型參數微調</div>
-	<em class='frame'>
-		<div><em><a href='mailto:porshenlai@gmail.com'>Lai, Porshen</a></em></div>
-		<div><em>Department of Finance</em></div>
-		<div><em>Chihlee University of Technology</em></div>
-	</em>
+	<div class='h1 ac' style='margin-bottom:1em'>模型微調<br/>Model Fine Tune</div>
+	<div class="frame">
+		<div>😊 <a href="mailto:porshenlai@gm.chihlee.edu.tw">Porshen Lai</a></div>
+		<div>🎓 Department of Finance,</div>
+		<div>🏫 Chihlee University of Technology</div>
+		<div>🕑 2026, Winter</div>
+	</div>
 </section>
 
-<section><h2>模型微調</h2><ul>
-	<li>Unsloth 框架，它透過底層 Triton 核心優化，能在極低顯存下對 Gemma 2 (2B) 進行 4-bit QLoRA 微調，訓練速度快且不會發生 OOM（Out of Memory）。</li>
-	<li><b>任務：</b> 輸入一段混亂的「金融新聞/授信筆記」，讓微調後的 Gemma 100% 穩定輸出結構化的金融 JSON 格式。</li>
-	<li><b>資料集格式：</b> 標準 Alpaca / Instruction 格式。</li>
-	<li><b>安裝必備套件</b><ul>
-		<li>pip install --no-deps "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"</li>
-		<li>pip install --no-deps xformers trl peft accelerator bitsandbytes</li>
-	</ul></li>
-	<li>適合 8GB VRAM 個人電腦（RTX 3060/4060）或 Google Colab 免費 T4 GPU 的 Python LoRA 訓練程式<div data-x='code'>
+<section>
+	<h2>模型微調</h2>
+	<ul>
+		<li>Unsloth 框架，它透過底層 Triton 核心優化，能在極低顯存下對 Gemma 2 (2B) 進行 4-bit QLoRA 微調，訓練速度快且不會發生 OOM（Out of Memory）。</li>
+		<li><b>任務：</b> 輸入一段混亂的「金融新聞/授信筆記」，讓微調後的 Gemma 100% 穩定輸出結構化的金融 JSON 格式。</li>
+		<li><b>資料集格式：</b> 標準 Alpaca / Instruction 格式。</li>
+		<li><b>安裝必備套件</b><ul>
+			<li>pip install --no-deps "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"</li>
+			<li>pip install --no-deps xformers trl peft accelerator bitsandbytes</li>
+		</ul></li>
+		<li>適合 8GB VRAM 個人電腦（RTX 3060/4060）或 Google Colab 免費 T4 GPU 的 Python LoRA 訓練程式<div data-x='code'>
 import torch
 from unsloth import FastLanguageModel
 from datasets import Dataset
@@ -160,18 +163,21 @@ print(result[0].split("### 輸出 JSON：\n")[1].replace(tokenizer.eos_token, ""
 	<li><b>匯出模型供 Ollama 使用：</b> Unsloth 最便利的功能之一，就是可以直接將微調好的模型導出成 .gguf 檔案，讓您匯入地端 Ollama：<div data-x='code'>
 # 將微調好的 LoRA 權重合併並導出為 4-bit 量化的 GGUF 檔
 model.save_pretrained_gguf("gemma_financial_json", tokenizer, quantization_method = "q4_k_m")
-	</div></li>
-	<li>產出 gemma_financial_json-unsloth.Q4_K_M.gguf 後，只需寫一張 Modelfile 就能直接在 Terminal 執行 ollama run 了！</li>
-</ul></section>
+		</div></li>
+		<li>產出 gemma_financial_json-unsloth.Q4_K_M.gguf 後，只需寫一張 Modelfile 就能直接在 Terminal 執行 ollama run 了！</li>
+	</ul>
+</section>
 
-<section><h2>微調後模型測試</h2><ul>
-	<li>步驟 1：準備 .gguf 模型檔案與目錄<ul>
-		<li>假設您透過 Unsloth 產出了 GGUF 檔案（例如名為 gemma_financial_json-unsloth.Q4_K_M.gguf）。</li>
-		<li>在電腦中建立一個新的資料夾（例如 my_fin_model）。</li>
-		<li>將 .gguf 檔案放入該資料夾中。</li>
-	</ul></li>
-	<li>步驟 2：撰寫 Ollama Modelfile<ul>
-		<li>在剛才建立的資料夾中，新增一個名為 Modelfile 的文字檔案。<div data-x='code'>
+<section>
+	<h2>微調後模型測試</h2>
+	<ul>
+		<li>步驟 1：準備 .gguf 模型檔案與目錄<ul>
+			<li>假設您透過 Unsloth 產出了 GGUF 檔案（例如名為 gemma_financial_json-unsloth.Q4_K_M.gguf）。</li>
+			<li>在電腦中建立一個新的資料夾（例如 my_fin_model）。</li>
+			<li>將 .gguf 檔案放入該資料夾中。</li>
+		</ul></li>
+		<li>步驟 2：撰寫 Ollama Modelfile<ul>
+			<li>在剛才建立的資料夾中，新增一個名為 Modelfile 的文字檔案。<div data-x='code'>
 # 1. 指定 GGUF 權重檔的路徑 (相對於 Modelfile 的路徑)
 FROM ./gemma_financial_json-unsloth.Q4_K_M.gguf
 
@@ -231,8 +237,9 @@ ollama create &lt;自訂名稱&gt; -f Modelfile
 			<li>運行與 API 串接</li>
 			<li>地端驗證：透過 ollama run &lt;自訂名稱&gt; 或 Python/LangChain 直接呼叫您的專屬地端模型。</li>
 		</ul></li>
-	</ul></li>
-</ul></section>
+		</ul></li>
+	</ul>
+</section>
 
 </body>
 </html>

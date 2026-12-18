@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="/res/icon.jpg">
+<script src="/App/page.js"></script>
+<base target='_blank'></base>
+<title></title>
+</head>
+<body style='opacity:0'>
+
+<div data-def='data:Info'><textarea type='hidden' data-v='value:doc'>{
+"科目名稱":"人工智慧商務應用",
+"授課教師":["賴柏伸"],
+"學分":"選修 (2)",
+"開課系科":"商管學院D班",
+"開課教室":"E41",
+"開課時間":"三 (13:20-15:10)",
+"Google教室":"",
+"Line群組":"",
+"教材課本":"自編教材",
+"授課方式":"課堂教學",
+"是否為全外語教學":"否",
+"輔導證照":[{"N":"AIL 專家級","U":"https://ipoetech.jyic.net/AIL"}],
+"輔導競賽":[],
+"業師協同教學":"否",
+"教學是否應用 IRS":"是",
+"是否為創新創業課程":"是",
+"課程是否使用程式語言":"是",
+"是否為 STEM 課程":"是",
+"是否使用 AI 輔助教學":["Gemini"],
+"SDGs 永續課程":["SDG 9 工業化、創新及基礎建設"],
+"成績比率":{
+	"平時":"50 % (多元彈性學習 10%, 證照或學習報告 25%, 出席率 15%)",
+	"期中":"25 % (上機測驗)",
+	"期末":"25 % (專題報告, 競賽參與優惠)"
+},
+"備註一":"Google Classroom",
+"聯絡方式":{
+	"位置":"管理資訊組",
+	"電話":"(02)2257-6167 轉 1486",
+	"E-Mail":"porshenlai@gm.chihlee.edu.tw"
+},
+"課程簡介":["本課程將帶領同學從「學習智慧」與「運⽤智慧進⾏推論」的觀點出發，探討⼈⼯智慧的發展脈絡。課程內容涵蓋從 ANI（弱⼈⼯智慧）、AGI（通⽤⼈⼯智慧）到 ASI（超級⼈⼯智慧）的歷史演進與未來展望，並深⼊解析 DIKW（資料、資訊、知識、智慧）⾦字塔架構，引導同學反思「智慧」的本質與定義。","隨著理解⼈類如何從觀察中歸納規則、發掘智慧的歷程，同學不僅能認識創造智能的⽅法與演進，更將培養正確使⽤「⽣成式⼈⼯智慧（Generative AI）」的核⼼素養——在追求效率的同時，仍能保持主體性，成為⽣活的主⼈，並精準掌控這項強⼤的⼯具。此外，本課程亦將輔導同學考取 TQC ⽣成式⼈⼯智慧應⽤能⼒鑑定證照，並⿎勵且指導同學組隊參加 Coding 101 ⼤學程式設計競賽，將商務創意發想付諸實現。"],
+"Brief Introduction":["This course explores the evolution of artificial intelligence through the lenses of \"acquiring intelligence\" and \"applying intelligence for reasoning.\" Covering the historical trajectory and future expectations from ANI (Artificial Narrow Intelligence) and AGI (Artificial General Intelligence) to ASI (Artificial Superintelligence), the curriculum introduces the DIKW (Data, Information, Knowledge, Wisdom) hierarchy to guide students in reflecting on the true essence of \"intelligence.\"","By examining how humans induce rules from observations and uncover intellectual processes, students will not only understand the methodology and evolution of creating intelligence, but also cultivate the essential literacy to utilize Generative AI effectively. The course empowers students to harness this powerful tool with precise control, enhancing efficiency while remaining the masters of their own lives. Furthermore, this course provides official guidance for the TQC Generative AI Certification and actively encourages students to participate in the Coding 101 Competition to pitch and develop their innovative business ideas."],
+"關鍵字":["Generative AI","DIKW Hierarchy","AI Evolution","TQC Certification","Coding 101 Competition"]
+}</textarea></div>
+
+<section class='page col'>
+	<div class='h1 ac' style='margin-bottom:1em'>人工智慧商務應用</div>
+	<div class="frame">
+		<div>😊 <a href="mailto:porshenlai@gm.chihlee.edu.tw">Porshen Lai</a></div>
+		<div>🎓 Department of Finance,</div>
+		<div>🏫 Chihlee University of Technology</div>
+		<div>🕑 2026, Winter</div>
+	</div>
+</section>
+
+<section data-xl='template:&this:Info'>
+	<h2>課程資訊</h2>
+	<table align='center' class='nvtable' width='95%'><tbody>
+		<tr><th>科目名稱:</th><td data-v='text:科目名稱'></td></tr>
+		<tr><th>學分:</th><td data-v='text:學分'></td></tr>
+		<tr><th>授課教師:</th><td data-v='text:授課教師'></td></tr>
+		<tr><th>開課系科:</th><td data-v='text:開課系科'></td></tr>
+		<tr><th>開課時間:</th><td data-v='text:開課時間'></td></tr>
+		<tr><th>開課教室:</th><td data-v='text:開課教室'></td></tr>
+		<tr><th>線上教室:</th><td><a data-v='attr:href:Google教室'>Google Classroom</a></td></tr>
+		<tr><th>課程群組:</th><td><a data-v='attr:href:Line群組'>Line</a></td></tr>
+		<tr><th>輔導證照:</th><td data-c='foreach:輔導證照'>
+			<a data-v='attr:href:U'><div data-v='text:N'></div></a>
+		</td></tr>
+		<tr><th>輔導競賽:</th><td data-c='foreach:輔導競賽'>
+			<a data-v='attr:href:U'><div data-v='text:N'></div></a>
+			<div class='red' style='font-size:50%'>參加競賽將得到期末專題優惠</div>
+		</td></tr>
+		<tr><th>成績比率:</th><td data-c='kvs:成績比率'>
+			<div>
+				<span data-v='text:_k_'></span>
+				<span data-v='text:_v_'></span>
+			</div>
+		</td></tr>
+	</tbody></table>
+</section>
+
+<section data-xl='template:&this:Info'>
+	<h2>課程簡介</h2>
+	<div class='frame' data-c='ss:課程簡介'>
+		<p data-v='text:_v_'></p>
+	</div>
+	<div class='frame' data-c='ss:Brief Introduction'>
+		<p data-v='text:_v_'></p>
+	</div>
+</section>
+
+<section data-xl='template:&this:Info'>
+	<h2>課程內容</h2>
+	<div style='padding-left:1em'>
+		<h3>📖 參考書: <span data-v='text:教材課本'></span></h3>
+		<div class='fold'>
+			<h3 data-h='fold'>📆 FEB.24 - APR.21</h3>
+			<ul>
+				<li>(01) <b>FEB.24</b>：人工智慧與 SDGs (非同步線上學習)</li>
+				<li><a href='../AI/Literacy.html'>負責任的 AI</a></li>
+				<li><a href='../AI/AIL-Specialist.html'>人工智慧素養 AIL-Specialist</a></li>
+				<li><a href='../AI/DeepLearning.html'>學習與推論 / 深度學習網路</a></li>
+				<li>回歸，分類與叢集</li>
+				<li>機率，統計與樣本空間</li>
+				<li>資料分析</li>
+				<li>資料前處理</li>
+				<li>電腦視覺</li>
+				<li>自然語言處理</li>
+				<li>(07) <b>APR.07</b>：春假</li>
+				<li>(09) <b>APR.21</b>：期中考試 (AIL 證照:<a href='https://fd100.chihlee.edu.tw/var/file/33/1033/img/1693/181725836.pdf'>畢業門檻</a>)</li>
+			</ul>
+		</div>
+		<div class='fold'>
+			<h3 data-h='fold'>📆 APR.28 - JUN.23</h3>
+			<ul>
+				<li>ANI 若人工智慧 / AGI 通用人工智慧 / ASI 超級人工智慧</li>
+				<li>Discriminative AI 與 Generative AI</li>
+				<li>專案開發 (版本控制, 使用者故事與敏捷開發)</li>
+				<li>翻譯任務</li>
+				<li>生成任務</li>
+				<li>影像生成任務</li>
+				<li>(16) <b>JUN.09</b>： 端午節</li>
+				<li>(17) <b>JUN.16</b>： 期末專題發表</li>
+				<li>(18) <b>JUN.23</b>： 學習成效回饋 (非同步線上學習)</li>
+			</ul>
+		</div>
+	</div>
+</section>
+
+</body>
+</html>
