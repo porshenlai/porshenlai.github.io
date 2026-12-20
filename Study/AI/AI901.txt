@@ -1,0 +1,1112 @@
+MCF AI-901 模擬試題（是非題）
+
+1 | O | 限制使用者使用授權資料，可降低使用AI系統時敏感資料暴露的風險。
+2 | X | 分享個人用戶資料促進協作，並支援負責任的AI實踐。
+3 | O | 保護個人資料並遵守資料法規是負責任AI的關鍵考量。
+4 | O | 多模態模型能解讀單一提示中包含的多張影像。
+5 | O | 在 Foundry 遊樂場中，你可以上傳本地檔案或指定公開可存取的網址來提供影像。
+6 | O | 你可以使用 Foundry Tools 中的 Azure Speech 服務，將通話轉錄為文字。
+7 | O | 你可以使用 Foundry Tools 服務中的 Azure Language，從通話逐字稿中擷取關鍵實體。
+8 | O | 你可以使用 Foundry Tools 裡的 Azure Speech服務，將通話音訊翻譯成另一種語言。
+9 | O | Foundry 工具中的 Azure Content Understanding能將文件、影像、音訊和影片檔案轉換成結構化輸出。
+10 | O | 在 Microsoft Foundry 入口中儲存Agent，會建立一個可在代理程式遊樂場測試的版本。
+11 | X | 在 Agent（代理）遊樂場測試代理之前，必須先發佈該代理。
+12 | O | 發佈代理可以讓代理透過穩定的端點或支援的管道使用。
+13 | O | 語音辨識能偵測並轉錄語音輸入。
+14 | X | Foundry Tools 中 Azure Speech 的「文字轉語音」功能，可以將輸入的文字翻譯並轉換為另一種語言的語音。
+15 | O | AI AGENT利用生成式AI模型根據使用者輸入建立行動。
+16 | X | AI 生成模型在執行每個使用者請求前會先重新訓練。
+17 | X | AI Agent會複製貼上資料庫中儲存的答案。
+18 | O | 系統提示可用來影響生成式 AI 模型所產生回應的行為與語氣。
+19 | O | 生成式 AI 模型根據訓練中學習的模式，預測序列中的下一個標記。
+20 | X | 提高 Temperature 參數使生成式AI模型產生的回應更具決定性與一致性。
+21 | O | Microsoft Foundry Tools 的影像分析功能可執行光學字元辨識（OCR）。
+22 | O | Microsoft Foundry Tools 的影像分析功能可為影像產生說明與描述標籤。
+23 | X | Microsoft Foundry Tools 的影像分析功能主要設計用來從文字提示產生新影像。
+24 | X | 為典型用戶檔案設計一套 AI 系統，足以支持包容性。
+25 | O | 提供無障礙介面與語言選項，有助於支持AI系統的包容性。
+26 | X | 活躍用戶眾多，代表 AI 系統提供包容性的體驗。 
+27 | O | 當使用者被告知 AI 系統的目的與限制時，透明度才是被支援的。
+28 | X | 透明度著重於提升系統效能與吞吐量。
+29 | O | 提供有意義的解釋，說明AI系統如何產生結果，有助於透明度。
+30 | X | Azure OpenAI 中的 GPT-4.1 模型用於根據自然語言提示生成影像。
+31 | O | Azure OpenAI 中的嵌入模型用於將文字轉換為數值向量。
+32 | O | Azure OpenAI 中的 Whisper 模型用於將語音轉換為文字。
+33 | O | 多模態生成式AI模型能解讀提示中的影像輸入。
+34 | O | 多模態模型可以處理包含文字與影像的提示。
+35 | X | 所有 AI 模型都能分析並生成影像。 
+36 | O | Foundry 工具中的 Azure Content Understanding能從文件與表單中擷取結構化欄位。
+37 | O | 在 Microsoft Foundry Agent Service中，將 tool_choice 設為 Required，確保代理在每次執行中必須呼叫一個或多個工具。
+38 | X | 在 Microsoft Foundry Agent Service 中，將代理的 tool_choice 設為 none，代表由模型決定是否呼叫工具。 
+39 | O | 在 Microsoft Foundry Agent Service中，將代理程式設定為auto（自動）tool_choice，讓代理程式能決定是否呼叫工具。
+40 | O | Content Understanding REST API 會同步分析內容，並在同一個回應（Response）中回傳結果。
+41 | X | Azure Content Understanding in Foundry Tools 分析器會以 HTML 格式回傳結果。
+42 | X | 語音合成將口語音訊轉換成書面文字。
+43 | X | 公平性可以透過專注於提升 AI 模型的整體準確度來達成。
+44 | O | 評估AI系統輸出以識別並減少跨人口群體的偏見，有助於公平性。
+45 | X | 確保AI系統的公平性意味著系統應該以相同的方式對待所有使用者輸入。
+46 | X | 使用 Azure Speech 在 Foundry 工具中進行批次轉錄，需要麥克風即時音訊輸入。
+47 | X | Azure Speech in Foundry 工具能分析影片幀，在轉錄音訊時偵測並標註物件。
+48 | O | Azure Speech 翻譯 Foundry 工具中的語音可以將語音翻譯成另一種語言的文字。
+49 | X | 生成式 AI 模型透過直接從模型的訓練資料複製儲存的文件來產生回應。
+50 | O | 對使用者提示的回應發生在推論階段。
+51 | O | 生成式 AI 模型透過根據從模型訓練資料中學習到的模式，預測下一個標記（Token）。
+52 | O | 嵌入模型可以產生所提供輸入的向量表示。
+53 | X | 採用摘要模型將口語音訊轉錄成書面文字。
+54 | X | 聊天完成模型可以產生語意任務的向量嵌入。
+55 | O | 要處理包含影像的提示，必須部署多模態生成式 AI 模型。
+56 | X | Voice Live 僅回傳文字轉錄。
+57 | O | Voice Live 結合了語音轉文字、推理與文字轉語音，成為單一的對話體驗。
+58 | X | Voice Live 需要你分別實作語音轉文字和文字轉語音服務。
+59 | O | 部署模型後，你可以在 Microsoft Foundry 入口網站的遊樂場發送提示和審查回應。
+60 | X | 遊樂場用於建立模型部署，然後才能測試模型。
+61 | O | 你可以直接從模型目錄部署支援的基礎模型。
+62 | O | Azure Content Understanding in Foundry Tools 的結果以 JSON 格式回傳。
+63 | X | Azure Content Understanding在 Foundry 工具中只能分析PDF文件。
+64 | X | 使用 OpenAI 回應 API 及視覺化模型時，影像只能以 base64 編碼的影像資料提供。
+65 | O | 在 Foundry 遊樂場中，你可以上傳本地影像，並在提示多模態模型時在同一訊息中加入文字。
+66 | X | 包含影像的提示需要部署純文字模型，因為多模態能力由應用層處理。
+67 | X | Foundry Tools 中的 Azure Language 服務能偵測文件中的手寫簽名。
+68 | O | Foundry Tools 中的 Azure Language 服務可識別文件中提及的公司與組織。
+69 | O | Foundry Tools 中的 Azure Language 服務可以辨識文字是以哪種語言撰寫。
+70 | X | 在 Microsoft Foundry SDK 中，ModelCatalogClient 類別提供對已部署專案及其連結資源的程式化存取。
+71 | X | 在應用程式中使用 Microsoft Foundry SDK 時，必須建立獨立的網路服務來與已部署的模型互動。
+72 | X | 要使用 Microsoft Foundry SDK，必須手動建構 HTTP 請求到模型端點。
+73 | X | 系統提示用於減少每分鐘代幣數（TPM）。
+74 | O | 系統提示詞引導生成式人工智慧模型的行為。
+75 | X | 系統提示可用來授權使用者。
+76 | X | 將 AI 系統部署到生產環境，消除了持續監控的需求。
+77 | O | 人機參與的做法為人工智慧產生的決策提供問責。
+78 | X | 公開建造人工智慧系統的人名，足以提供問責。
+79 | X | 從舊銷售數據預測未來銷售數字是生成式人工智慧的例子。
+80 | O | 從產品評論分析顧客情緒是自然語言處理工作負載的例子。
+81 | O | 辨識使用者上傳影像中的物件是一項電腦視覺工作。
+82 | X | 溫度參數可以在部署模型前設定。
+83 | X | 在推論過程中，模型名稱被用來將請求路由到特定部署。 
+84 | O | 模型部署後，程式碼與測試工具皆可用來與模型互動。
+85 | O | Microsoft Foundry 的 Evaluators 可以評估生成式 AI 模型所產生回應的品質與安全性。
+86 | X | Microsoft Foundry 的 Evaluators 能在偵測到品質問題時自動重新訓練已部署的生成式 AI 模型。
+87 | X | Microsoft Foundry 中的 Evaluators 取代了設定令牌限制的需求。 
+88 | O | 在 Microsoft Foundry 入口網站中儲存代理程式會建立可在 Agents 遊樂場中測試的版本。 
+89 | O | 發佈代理程式可讓代理程式透過穩定的端點或支援的管道使用。
+90 | X | 您必須先發佈代理程式，才能在 Agents 遊樂場中測試代理程式。
+
+MCF AI-901（單選題）
+
+第 1 題｜答案：1
+你正在打造一個處理客戶資訊的 AI 解決方案。 哪一項任務是 Microsoft 負責任 AI 隱私與安全原則的典範？
+ * 透過角色控制來加密儲存的客戶資料並限制系統存取。
+ * 在意外條件下測試系統，以防止有害故障。
+ * 評估跨人口統計群體的模型輸出，以減少偏差。
+ * 請說明系統如何產生預測。
+
+第 2 題｜答案：2
+你打算開發一個在 Foundry 模型中使用 Azure OpenAI 的 AI 應用程式。此解決方案需要分配特定的吞吐量。 你應該使用哪種部署方式？
+ * 資料區標準
+ * 已配置
+ * 標準版
+ * 全域批次
+
+第 3 題｜答案：2
+你正在打造一款基於 AI 的貸款核准應用程式。 你需要確保應用程式能記錄貸款被核准或拒絕的原因，並將報告提供給申請人。
+這是 Microsoft 負責任 AI 原則的一個範例？
+ * 問責機制
+ * 透明度
+ * 公平性
+ * 包容性
+
+第 4 題｜答案：1
+你擁有一套基於 AI 的貸款核准系統。 在測試過程中，你會發現系統存在性別偏見。 這違反了哪一個負責任的AI原則？
+ * 公平性
+ * 透明度
+ * 問責機制
+ * 可靠性與安全性
+
+第 5 題｜答案：2
+你正在開發一個應用程式，透過 Foundry 工具中的 Azure Content Understanding 從 PDF 中擷取欄位。 你需要使用 Python SDK 提交 PDF 進行分析並取得擷取結果。 你該怎麼做？
+ * 呼叫 analyze ( ) 以同步回傳同一請求中擷取的欄位。
+ * 呼叫 begin_analyze ( )，然後呼叫 poller.result ( ) 以取得結果。
+ * 將 PDF 提交分析器，從請求標頭讀取結果。
+ * 使用光學字元辨識（OCR）從 PDF 中擷取文字並映射程式碼中的欄位。
+
+第 6 題｜答案：3
+你應該使用哪一種 Azure OpenAI 模型來摘要文件中的文字？
+ * DALL-E
+ * Whisper
+ * GPT-5
+ * Codex
+
+第 7 題｜答案：2
+你有一個包含具備視覺功能（vision-enabled）模型部署的 Microsoft Foundry 專案。你需要開發一個應用程式，能傳送包含文字和影像網址的訊息。解決方案必須確保最快的回應時間。你應該在請求中包含哪種訊息結構？
+ * 系統訊息僅包含文字項目，並以獨立請求傳送影像項目
+ * 使用者訊息，內容陣列中包含文字項目與影像項目
+ * 一個系統訊息，內容陣列中同時包含文字項目與影像項目
+ * 使用者訊息僅包含文字項目，並以獨立請求傳送影像項目
+
+第 8 題｜答案：4
+在 Microsoft Foundry 入口網站中，你可以建立一個名為 Agent1 的代理程式，然後部署該代理程式。 你開啟 Foundry 遊樂場以測試 Agent1。 遊樂場使用什麼來確保測試反映生產行為？
+ * 由遊樂場產生的預設組態
+ * 最後一個未部署的儲存組態草稿
+ * 沒有任何代理程式指令或工具的模型基本行為。
+ * Agent1 的組態
+
+第 9 題｜答案：1
+你有一個包含顧客評論的網站。 你需要將評論以英文儲存，並根據每位用戶的地理位置，以各自語言呈現給使用者。 你應該使用哪一種自然語言處理工作負載？
+ * 翻譯
+ * 語言建模
+ * 語音辨識
+ * 關鍵片語擷取
+
+第 10 題｜答案：4
+你正在開發一個應用程式，透過 Foundry Tools 中的 Azure Content Understanding 分析上傳的影片檔案。 你需要確保應用程式能從影片中擷取結構化資訊。 應用程式應該叫什麼名字？
+ * Foundry Tools 中 Azure Visio 的 Image Analysis API
+ * Azure OpenAI
+ * Foundry Tools 中 Azure Language 的情感分析
+ * Azure Content Understanding中的 Analyze API
+
+第 11 題｜答案：4
+你正在開發一個輕量級應用程式，能透過 Microsoft Foundry SDK 程式化呼叫代理程式。 你需要找出代理程式（agent）ID。 你該怎麼做？
+ * Foundry 入口網站，複製專案名稱。
+ * 在 Foundry 工具目錄中，複製Agent使用的工具名稱。
+ * 在型號目錄中，打開型號卡並複製型號家族名稱。
+ * 在 Foundry 遊樂場，選擇程式碼，並查看 .env 變數。
+
+第 12 題｜答案：2
+你正在開發一個應用程式，透過 Foundry Tools 中的 Azure Language來摘要客戶意見。 你需要安裝 Azure Language SDK。 你應該安裝哪個 Python 套件？
+ * azure-search-documents
+ * azure-ai-textanalytics
+ * langchain
+ * azure-ai-translation-text
+
+第 13 題｜答案：1
+你正在開發一個應用程式，透過 Microsoft Foundry Tools 中的 Azure Speech，持續從預設麥克風轉錄語音。 你需要用麥克風進行語音轉文字轉錄。 你應該使用哪一個 Python 類別（class）？
+ * SpeechRecognizer
+ * SpeechConfig
+ * AudioOutputConfig
+ * SpeechSynthesizer
+
+第 14 題｜答案：2
+你正在開發一個使用 Foundry Tools 中的 Azure Speech 應用程式。 你需要透過建立 SpeechConfig 物件來初始化 Python 的 Speech SDK。 你應該指定哪些數值？
+ * 儲存帳戶金鑰與連線字串
+ * Foundry 資源金鑰與端點
+ * Foundry 專案名稱與專案終點
+ * 模型部署名稱與模型端點
+
+第 15 題｜答案：4
+你需要打造一個能以詳細書面說明回應使用者問題的 AI 解決方案。 你應該使用哪一種 AI 模型？
+ * 嵌入模型
+ * 語音辨識模型
+ * 影像生成模型
+ * 文字生成模型
+
+第 16 題｜答案：2
+當您設計一套 AI 系統來評估貸款是否應被核准時，用於決策的因素應該是可解釋的。 這是 Microsoft 負責任 AI 指導原則的一個範例？
+ * 公平性
+ * 透明度
+ * 隱私與安全
+ * 包容性
+
+第 17 題｜答案：2
+選擇正確完成句子的答案。 詢問聊天機器人是否會下雨，並獲得天氣預報，就是這樣的例子___________
+ * 電腦視覺。
+ * 自然語言處理。
+ * 預測與預測。
+
+第 18 題｜答案：4
+你正在設計一套賦能所有人的AI系統，包括聽力、視覺及其他障礙者。 這是 Microsoft 負責任 AI 指導原則的一個範例？
+ * 可靠性與安全性
+ * 公平性
+ * 問責機制
+ * 包容性
+
+第 19 題｜答案：4
+貴公司有數千通多語言的客戶支援通話錄音，並以音訊檔案儲存在 Azure 儲存裝置中。你需要產生所有錄音的文字逐字稿。你應該使用哪一種 Azure Speech in Foundry 工具功能？
+ * 文字轉語音
+ * 語音翻譯
+ * 語音轉文字即時轉錄
+ * 語音轉文字批次轉錄
+
+第 20 題｜答案：3
+你需要打造一個 AI 解決方案，根據使用者提供的書面描述產生新的產品影像。 你應該使用哪一種 AI 工作負載？
+ * 影像分析
+ * 物體偵測
+ * 影像生成
+ * 光學字元辨識（OCR）
+
+第 21 題｜答案：4
+你計劃將生成式 AI 模型部署到 Microsoft Foundry 位於美國東部 Azure 的專案中。 你應該先檢查什麼？
+ * 認證方法
+ * REST API 支援
+ * 代幣限制
+ * 模型可用性
+
+第 22 題｜答案：1
+有什麼 Microsoft 負責任 AI 透明原則的例子？
+ * 幫助使用者理解 AI 系統所做的決策
+ * 確保所有申請者均等分配機會
+ * 確保使用者的特權資料以安全方式儲存
+ * 確保開發者對他們所創造的解決方案負責
+
+第 23 題｜答案：2
+你需要開發一個應用程式，將錄音音訊轉成文字，然後朗讀產生的回應。 你應該用什麼？
+ * Foundry Tools 中的 Azure Translator
+ * Azure Speech in Foundry Tools
+ * Azure 文件智慧在 Foundry 工具中
+ * Azure Language in Foundry Tools
+
+第 24 題｜答案：2
+你有 Azure 訂閱。 你需要建立一個 Microsoft Foundry 專案，能在 Foundry 工具中使用 Azure Content Understanding 從發票中擷取結構化資料。 你應該先設定什麼？
+ * 一個 Microsoft Foundry 專案
+ * 一個 Microsoft Foundry 資源
+ * 一個 Azure AI 搜尋服務
+ * 一個 Azure OpenAI 資源
+
+第 25 題｜答案：1
+你有一個 Microsoft Foundry 專案，裡面有一個已部署的生成式 AI 模型。 你需要使用 Microsoft Foundry SDK 來開發應用程式，將聊天提示發送到已部署的模型。 申請表必須包含哪些資訊？
+ * 憑證、端點網址與模型部署名稱
+ * Foundry 專案顯示名稱、模型訓練資料集及任務類型
+ * 匯出的遊樂場會話歷史、端點網址及任務類型
+ * 模型訓練資料集、匯出的遊樂場會話歷史，以及 Foundry 專案顯示名稱
+
+第 26 題｜答案：3
+你正在開發一個名為 App1 的應用程式，用來分析顧客回饋。 App1 將從 Microsoft Foundry 中的生成式 AI 代理程式呼叫 Foundry 工具中的 Azure Language。 你需要確保代理程式能存取 Azure Language的文字分析。 你應該設定什麼？
+ * 一個 Azure Speech 資源
+ * Foundry 模型部署
+ * the Azure Language MCP server
+ * Azure AI 搜尋索引
+
+第 27 題｜答案：3
+你需要在 Microsoft Foundry 中建立一個 AI 代理程式，該代理程式在回應使用者時遵循特定角色和行為。 你應該設定什麼？
+ * 最大完成標記數
+ * 每分鐘代幣數（TPM）
+ * 系統指令
+ * 溫度
+
+第 28 題｜答案：3
+你正在開發一個應用程式，透過 Foundry 工具中的 Azure Content Understanding 分析語音信箱錄音。 你需要轉錄錄音，並從音頻中提取結構化資訊。 你應該使用哪一種分析儀？
+ * 影像分析儀
+ * 影像分析儀
+ * 音訊分析儀
+ * 文件分析器
+
+第 29 題｜答案：2
+你有一個包含願景驅動模型部署的 Microsoft Foundry 專案。 你使用 Azure OpenAI 回應 API 向模型發送提示。 你需要提供一張影像供分析。 你應該在申請中包含哪一項內容？
+ * image_base64
+ * input_image
+ * image_generation
+ * output_image
+
+第 30 題｜答案：1
+你有一個 Microsoft Foundry 專案，裡面有一個名為 Agent1 的代理程式。 你需要確保 Agent1 在回應使用者輸入時，總是呼叫 Azure 函式。 你應該把 Agent1 tool_choice設成什麼？
+ * 必要（required）
+ * 自動（auto）
+ * 無（none）
+
+第 31 題｜答案：2
+你有100支教學影片，裡面完全沒有音訊。每支教學影片都有腳本。你需要根據劇本為每支影片產生旁白音訊檔。 你應該使用哪種類型的工作負載（workload）？
+ * 語言建模
+ * 語音合成
+ * 語音辨識
+ * 翻譯
+
+第 32 題｜答案：3
+你正在開發一個應用程式，錄製使用者的聲音，並將錄音音訊傳送到已部署的 Microsoft Foundry 多模態模型中。 你需要把使用者的請求傳送給模型。 你應該在申請中包含什麼？
+ * 文字嵌入向量
+ * 音訊框架的影像
+ * 一個音訊輸入提示
+ * 聲音的文字逐字稿
+
+第 33 題｜答案：3
+你正在開發一套系統來預測英國駕駛人的保險價格。 你需要盡量減少系統中的非預期偏見。你該怎麼做？
+ * 取一個完全隨機的訓練樣本。
+ * 建立一個使用全球保險公司資料的訓練資料集。
+ * 請取一個能代表英國人口的訓練樣本。
+ * 在抽樣前，從資料中移除有關受保護特徵的資訊。
+
+第 34 題｜答案：3
+你正在打造一個AI系統。 你應該包含哪一項任務，以幫助服務符合 Microsoft 負責任 AI 透明原則？
+ * 確保所有視覺內容都有可由螢幕閱讀器閱讀的相關文字。
+ * 啟用自動擴展功能，確保服務能根據需求擴展。
+ * 提供文件協助開發者除錯程式碼。
+ * 確保訓練資料集能代表整體族群。
+
+第 35 題｜答案：3
+哪句話是 Microsoft 負責任 AI 原則的範例？
+ * AI系統必須公開個人資料。
+ * AI系統必須保護公司的利益。
+ * AI系統必須是可理解的。
+ * AI系統必須只使用公開可用的資料。
+
+第 36 題｜答案：3
+從影像擷取文字是哪種 AI 能力的例子？
+ * 影像描述
+ * 文本分析
+ * 光學字元辨識（OCR）
+ * 物體偵測
+
+第 37 題｜答案：1
+你應該使用哪種類型的 Azure AI 工作負載來根據文章文本製作插圖？
+ * 生成式AI
+ * Foundry Tools中的Azure Document Intelligence
+ * 自然語言處理
+ * 電腦視覺
+
+第 38 題｜答案：4
+你需要將書面顧客通知轉換成聽起來自然的語音，並能在電話系統上播放。 你應該使用哪一種 Azure Speech in Foundry 工具功能？
+ * 語音翻譯
+ * 語音辨識
+ * 語者辨識
+ * 語音合成
+
+第 39 題｜答案：1
+將負責任的AI原則與適當需求相匹配。 「體制不得基於性別、種族或年齡進行歧視。」
+ * 公平性
+ * 隱私與安全
+ * 可靠性與安全性
+ * 透明度
+
+第 40 題｜答案：4
+將負責任的AI原則與適當需求相匹配。 「自動化決策流程必須被記錄，讓核准使用者能辨識決策原因。」
+ * 公平性
+ * 隱私與安全
+ * 可靠性與安全性
+ * 透明度
+
+第 41 題｜答案：4
+您的公司負責處理客服電子郵件。 你需要實作一個 AI 解決方案，能自動辨識電子郵件中提及的人、組織和地點。 你應該採用哪一種文本分析技巧？
+ * 摘要
+ * 關鍵片語擷取
+ * 情感分析
+ * 命名實體識別（NER）
+
+第 42 題｜答案：4
+你部署AI系統協助招聘決策。公司政策要求人工審查員監督AI生成的推薦，並對最終聘用決策負責。這是哪一個 Microsoft 負責任的 AI 原則範例？
+ * 透明度
+ * 可靠性與安全性
+ * 公平性
+ * 問責機制
+
+第 43 題｜答案：1
+貴公司為使用者提供關於 AI 系統目的、功能及限制的明確資訊。 這是哪一個 Microsoft 負責任的 AI 原則範例？
+ * 透明度
+ * 可靠性與安全性
+ * 公平性
+ * 問責機制
+
+第 44 題｜答案：2
+你有一個 Python 應用程式，透過 Foundry Tools 中的 Azure Content Understanding 從發票中擷取欄位。 你提交一份PDF來分析。 應用程式應該怎麼做才能取得結果？
+ * 使用光學字元辨識（OCR）從 PDF 中解析文字並映射程式碼中的欄位。
+ * 輪詢操作結果直到非同步分析工作成功為止。
+ * 向 Microsoft Foundry 端點發送 GET 請求，下載分析器結構。
+ * 以相同輸入反覆呼叫 begin_analyze（）以強制同步回應。
+
+第 45 題｜答案：2
+使用 Foundry 工具中的 Azure Vision 服務可以執行哪些動作？
+ * 在直播影片串流中辨識動物品種
+ * 從手寫信件中提取資料
+ * 從文件中提取關鍵詞
+ * 為訓練影片建立縮圖
+
+第 46 題｜答案：3
+哪種自然語言處理功能可以用來辨識客戶回饋調查中的主要討論重點？
+ * 實體識別
+ * 語言偵測
+ * 關鍵片語擷取
+ * 翻譯
+
+第 47 題｜答案：1
+你有一個 Microsoft Foundry 專案，裡面有支援視覺的 GPT 模型部署。你需要開發一個應用程式，能在一次請求中傳送影像和文字問題給模型。 你應該用什麼？
+ * Azure OpenAI 回應 API
+ * the Azure OpenAI Images API 端點僅支援
+ * 影像分析REST API
+ * 語音轉文字 REST API
+
+第 48 題｜答案：4
+將負責任 AI 的原則與適當的描述相符。 「AI系統必須持續按預期運作，即使在意外條件下。」
+ * 公平性
+ * 包容性
+ * 隱私與安全
+ * 可靠性與安全性
+
+第 49 題｜答案：3
+將負責任 AI 的原則與適當的描述相符。 「AI系統必須保護並保障個人及企業資訊。」
+ * 公平性
+ * 包容性
+ * 隱私與安全
+ * 可靠性與安全性
+
+第 50 題｜答案：2
+將負責任的AI原則與適當需求相匹配。 「個人資料必須只對核准使用者可見。」
+ * 公平性
+ * 隱私與安全
+ * 可靠性與安全性
+ * 透明度
+
+第 51 題｜答案：2
+選擇正確完成句子的答案。 根據Microsoft___________負責任AI原則，AI系統不應反映用於訓練系統的資料集的偏見。
+ * 問責機制
+ * 公平性
+ * 包容性
+ * 透明度
+
+第 52 題｜答案：1
+選擇正確完成句子的答案。 使用 OpenAI 回應 API 及視覺化模型時，你可以在請求中包含影像，並提供該影像作為___________。
+ * 一個 base64 編碼的影像資料
+ * CSV 檔案附件
+ * 一個 MP4 影片串流
+ * 一種共享存取簽章（SAS）token
+
+第 53 題｜答案：2
+將描述與對應的 Microsoft Foundry 工具相匹配。 要回答，請將左欄的相關描述拖曳到右邊的工具。每種描述可以使用一次、多次，或完全不使用。
+「語音合成：___________」
+ * 從輸出中擷取實體
+ * 產生語音輸出
+ * 轉錄口語輸入
+ * 翻譯口語輸入
+
+第 54 題｜答案：3
+將描述與對應的 Microsoft Foundry 工具相匹配。
+「語音辨識：___________」
+ * 從輸出中擷取實體
+ * 產生語音輸出
+ * 轉錄口語輸入
+ * 翻譯口語輸入
+
+第 55 題｜答案：3
+你正在設計一套能自動產生保險報價的系統。 將 Microsoft 負責任的 AI 原則與相關需求相匹配。 「系統必須對使用螢幕閱讀器或其他輔助技術的客戶開放。」
+ * 問責制
+ * 公平性
+ * 包容性
+ * 隱私與安全
+
+第 56 題｜答案：4
+你正在設計一套能自動產生保險報價的系統。 將 Microsoft 負責任的 AI 原則與相關需求相匹配。 「決策過程必須被記錄，以便工作人員能辨識特定引述背後的理由。」
+ * 問責制
+ * 公平性
+ * 包容性
+ * 透明度
+
+第 57 題｜答案：4
+你正在設計一套能自動產生保險報價的系統。 將 Microsoft 負責任的 AI 原則與相關需求相匹配。 「客戶的個人資訊必須只對參與決策過程的員工可見。」
+ * 問責制
+ * 公平性
+ * 包容性
+ * 隱私與安全
+
+第 58 題｜答案：1
+選擇正確完成句子的答案。 在使用 Microsoft Foundry SDK 開發輕量級聊天應用程式時，請使用 ___________ 類別來存取部署、代理程式和索引。
+ * AIProjectClient
+ * ChatCompletions客戶端
+ * FoundryLocalManager
+ * ModelCatalogClient
+
+第 59 題｜答案：1
+選擇正確完成句子的答案。 在 Microsoft Foundry 部署支援視覺的 GPT 模型後，你可以設定應用程式向___________發送請求。
+ * 模型的端點
+ * 模型評估流程
+ * Foundry遊樂場
+ * 模型的訓練資料集
+
+第 60 題｜答案：1
+選擇正確完成句子的答案。 在生成式 AI 模型部署後，應用程式會呼叫該模型的___________，向該模型發送請求。
+ * API 端點
+ * 嵌入向量
+ * 訓練資料集
+ * URL 參數
+
+第 61 題｜答案：1
+選擇正確完成句子的答案。 自然語言處理可以用來___________。
+ * 將電子郵件訊息分類為工作相關或個人內容。
+ * 預測未來租車的數量。
+ * 預測哪些網站訪客會進行交易。
+ * 當工廠偵測到極高溫度時，會停止製程。
+
+第 62 題｜答案：1
+選擇正確完成句子的答案。 Microsoft負責任的AI透明原則要求AI系統___________。
+ * 要讓使用者能清楚說明
+ * 保護敏感用戶資料
+ * 減少決策中的偏見
+ * 需要人工監督
+
+第 63 題｜答案：3
+選擇正確完成句子的答案。 ___________ 是語音辨識的一個例子。
+ * 語音啟動的安全鑰匙系統
+ * 為影片錄製製作音頻評論
+ * 為影片錄製製作字幕
+ * 辨識影片逐字稿中的關鍵字
+
+第 64 題｜答案：1
+選擇正確完成句子的答案。 偵測並閱讀掃描文件與影像文字的資訊擷取解決方案依賴___________。
+ * 電腦視覺
+ * 影像生成
+ * 情感分析
+ * 語音合成
+
+第 65 題｜答案：3
+選擇正確完成句子的答案。 Microsoft 負責任的 AI 可靠性與安全性原則要求AI系統___________。
+ * 允許人工監督
+ * 確保公平的結果
+ * 在預期條件下持續表現
+ * 提供清楚的說明
+
+第 66 題｜答案：2
+選擇正確完成句子的答案。 評估不同人口統計群體的模型結果以減少偏見，是負責任 AI ___________原則Microsoft的例子。
+ * 問責機制
+ * 公平性
+ * 隱私與安全
+ * 透明度
+
+第 67 題｜答案：2
+選擇正確完成句子的答案。 ___________ 將語音轉成文字。
+ * Azure Language in Foundry Tools
+ * Azure Speech in Foundry Tools
+ * Azure Vision in Foundry Tools
+ * Azure OpenAI in Foundry Models
+
+第 68 題｜答案：2
+選擇正確完成句子的答案。 作為應用程式的一部分，對使用者輸入的問題進行互動式回答，是 ___________ 的範例。
+ * 電腦視覺。
+ * 自然語言處理。
+ * 預測。
+
+第 69 題｜答案：1
+選擇正確完成句子的答案。 確保人類審查員監督 AI 產生的決策並對最終結果負責，是Microsoft負責任 AI 原則「___________」的範例。
+ * 問責機制
+ * 公平性
+ * 隱私與安全
+ * 透明度
+
+第 70 題｜答案：1
+選擇正確完成句子的答案。 電腦視覺模型___________。
+ * 分析影像以偵測物體
+ * 根據文字提示創造新的視覺內容
+ * 將結構化數值資料組織成預測類別
+ * 利用模式匹配從固定資料庫中擷取相似影像
+
+第 71 題｜答案：3
+選擇正確完成句子的答案。 ___________ 用於從文本中擷取日期、數量和地點。
+ * 關鍵詞萃取
+ * 語言偵測
+ * 命名實體識別（NER）
+ * 情感分析
+
+第 72 題｜答案：3
+選擇正確完成句子的答案。 在 Foundry Tools 中使用 Azure Content Understanding 分析內容時，由 ___________ 定義要擷取哪些欄位。
+ * 關鍵字列表
+ * 僅光學字元辨識（OCR）處理
+ * 一個結構
+ * 同步 API 呼叫
+
+第 73 題｜答案：2
+選擇正確完成句子的答案。 在開發自駕車 AI 系統時，應運用負責任 AI 的 Microsoft ___________ 原則，以確保系統在其生命週期內持續運作。
+ * 公平性
+ * 可靠性與安全性
+ * 問責機制
+ * 包容性
+
+第 74 題｜答案：1
+選擇正確完成句子的答案。 該___________用於比較及部署Microsoft Foundry中生成式AI開發的多種模型。
+ * 模型目錄
+ * 監視器頁面
+ * 服務端點頁面
+ * 解決方案範本頁面
+
+第 75 題｜答案：2
+選擇正確完成句子的答案。 根據影片畫面計算某區域動物數量就是___________的例子。
+ * 預測。
+ * 電腦視覺。
+ * 知識挖掘。
+
+第 76 題｜答案：4
+選擇正確完成句子的答案。 要定義Agent的角色與行為，必須為Agent設定一個___________。
+ * 部署槽
+ * 嵌入索引
+ * 微調工作
+ * 系統提示
+
+第 77 題｜答案：3
+選擇正確完成句子的答案。 若要啟用 Microsoft Foundry 中的代理程式在 Foundry 工具中呼叫 Azure Language的文字分析，您必須設定 ___________。
+ * Azure AI 搜尋索引
+ * Foundry 模型部署
+ * the Azure Language MCP server
+ * 一個 Azure Speech 資源
+
+第 78 題｜答案：4
+選擇正確完成句子的答案。 「Foundry 工具中的 Azure Content Understanding利用 ___________ 將語音與視訊轉換為文字。」
+ * 語者分段
+ * 關鍵片語擷取
+ * 合成
+ * 轉錄
+
+第 79 題｜答案：3
+你正在打造一個聊天機器人，將利用自然語言處理（NLP）根據使用者的文字輸入執行以下動作：
+ * 接受客戶訂單。
+ * 取得支援文件。
+ * 取得訂單狀態更新。
+   你應該使用哪一種類型的自然語言處理？
+ * 翻譯
+ * 命名實體識別
+ * 語言理解
+ * 情感分析
+
+第 80 題｜答案：3
+你正在為 Microsoft Foundry 專案部署生成式 AI 模型。 你會為模型分配較高的每分鐘標記數（TPM）。 這種改變的結果是什麼？
+ * 該模型的 Azure 區域可用性會改變。
+ * 該模型能產生較短的回應並提供額外的來源引用。
+ * 模型部署處理輸入的速度與規模會有所變化。
+ * 該模型能產生更長的回應。
+
+第 81 題｜答案：4
+你正在開發一個應用程式，透過 Foundry 工具中的 Azure Content Understanding，來處理語音信箱錄音。 Azure Content Understanding 使用哪個功能來將音訊轉換成文字？
+ * 光學字元辨識（OCR）
+ * 聲音直播
+ * 關鍵詞語擷取
+ * 轉錄
+
+第 82 題｜答案：1
+你有一個包含視覺驅動模型部署的 Microsoft Foundry 專案。 你需要建立一個提示，確保模型能產生相關且有用的回應。 你應該在題目中包含什麼？
+ * 任務描述
+ * 模型的部署名稱
+ * 型號的版本號
+ * 影像的資料集識別碼
+
+第 83 題｜答案：2
+你應該使用Foundry Tools服務中的Azure Language服務的哪一項功能來自動化文字資料中姓名和電話號碼的遮蔽？
+ * 自訂文本分類
+ * 個人識別資訊（PII）偵測
+ * 實體連結
+ * 自訂命名實體識別（NER）
+
+第 84 題｜答案：1
+你使用自然語言處理來處理 Microsoft 新聞報導中的文字。 你將收到以下表格所示的輸出。 執行了哪一種自然語言處理？
+> 原文：
+> 幾個星期以來，學生與教師們已經適應了遠距教學中令人捉摸不清的行程。今天，我想要在這措手不及的遠距教學轉變過程中，感謝所有攜手將教室與同學聯繫在一起的教育工作者。這項改變不但需要每個人共同努力，同時在現代教育史上也是前所未聞。我們已經在 175 個國家/地區中，見證 183,000 間機構使用 Microsoft Teams，使得許多地區、學區以及大學迅速進入遠距教學環境。
+> 輸出結果：
+>  * 現在 [DateTime]
+>  * 學生 [PersonType]
+>  * 教師 [PersonType]
+>  * 遠距教學 [Skill]
+>  * 今天 [DateTime-Date]
+>  * 教育工作者 [PersonType]
+>  * 教室 [Location]
+>  * 同學 [PersonType]
+>  * 遠距教學 [Skill]
+>  * 歷史 [Skill]
+>  * 教育 [Skill]
+>  * 遠距教學 [Skill]
+>  * Microsoft [Organization]
+>  * 175 [Quantity-Number]
+>  * 183,000 [Quantity-Number]
+> 
+ * 實體識別
+ * 情感分析
+ * 關鍵詞語擷取
+ * 翻譯
+
+第 85 題｜答案：2
+你正在使用 Azure Speech SDK 來開發一個支援即時語音對話的 Python 應用程式。 你應該用哪個 Azure Speech 類別來設定與 Azure Speech 服務的連線？
+ * SpeechRecognizer
+ * SpeechConfig
+ * AudioOutputConfig
+ * SpeechSynthesizer
+
+第 86 題｜答案：2
+你正在開發一個使用 Azure Language SDK 和 Microsoft Foundry 資源的應用程式。 你需要從非結構化文本中回傳一份重要主題清單。 你應該用哪種 Python 方法？
+ * client.recognize_entities ( )
+ * client.extract_key_phrases ( )
+ * client.recognize_linked_entities ( )
+ * client.begin_extract_summary ( )
+
+第 87 題｜答案：4
+你正在開發一個網頁應用程式，可以處理發票來計算費用。 你需要利用定義的結構架構，從發票中提取結構化欄位，包括巢狀值。 你應該用什麼？
+ * Azure Speech in Foundry Tools 中的轉錄工作流程
+ * 僅具備光學字元辨識（OCR）的文件處理管線
+ * 一個Azure AI 搜尋服務
+ * An analyzer in Azure Content Understanding in Foundry Tools
+
+第 88 題｜答案：4
+你正在開發一款應用程式，幫助員工根據使用者提示撰寫電子郵件和報告。 你應該用什麼？
+ * Azure Machine Learning studio
+ * Azure Vision in Foundry Tools
+ * Azure Speech in Foundry Tools
+ * Azure OpenAI in Foundry Models
+
+第 89 題｜答案：1
+你們公司想打造一台瓶子回收機。回收機必須使用攝影機自動辨識正確形狀的瓶子，並拒絕其他所有物品。 公司應該使用哪種類型的 AI 工作負載？
+ * 電腦視覺
+ * 知識挖掘
+ * 生成式人工智慧
+ * 自然語言處理
+
+第 90 題｜答案：4
+你需要打造一個 AI 解決方案，根據產品及其目標受眾的簡短描述，生成行銷電子郵件草稿。 你應該使用哪一種 AI 工作負載？
+ * 文本分類
+ * 電腦視覺
+ * 語音辨識
+ * 生成式人工智慧
+
+第 91 題｜答案：2
+你需要比較大型語言模型（LLMs）在生成式 AI 解決方案中的成本。 你應該在 Microsoft Foundry 入口網站中使用什麼？
+ * 合規
+ * 模型排行榜
+ * 工具
+ * 評估者目錄
+
+第 92 題｜答案：2
+你正在開發一款由 AI 驅動的客戶支援應用程式。 哪一項任務是 Microsoft 負責任 AI 包容性原則的典範？
+ * 說明預測是如何產生的。
+ * 設計介面以支援多種語言與螢幕閱讀器。
+ * 透過角色控制來加密儲存的客戶資料並限制存取。
+ * 評估跨人口統計群體的模型輸出，以減少偏差。
+
+第 93 題｜答案：4
+你有一個 Microsoft Foundry 專案，裡面有生成式 AI 模型的部署。 你需要確保模型產生的回應能將成本降到最低，並且保持在定義長度內。 你應該設定哪個參數？
+ * 模型版本設定（Model version settings）
+ * Top_P
+ * 溫度（Temperature）
+ * 最大完成度代幣（Max Completion Tokens）
+
+第 94 題｜答案：2
+你正在檢視公司使用 AI 的最佳實務。 每個任務代表哪一個 Microsoft 負責任的 AI 原則？ 「檢視模型輸出以確保決策不偏向特定人口統計群體：」
+ * 問責制
+ * 公平性
+ * 包容性
+ * 隱私與安全
+
+第 95 題｜答案：3
+你正在檢視公司使用 AI 的最佳實務。 每個任務代表哪一個 Microsoft 負責任的 AI 原則？要回答，將適當的原則拖到正確的任務上。 每個任務可以只用一次、多次，或根本不用。你可能需要拖動分割條到面板間或捲動才能查看內容。 「在不同條件下測試 AI 系統以減少意外故障：」
+ * 問責制
+ * 公平性
+ * 可靠性與安全性
+ * 透明度
+
+第 96 題｜答案：4
+你正在檢視公司使用 AI 的最佳實務。 每個任務代表哪一個 Microsoft 負責任的 AI 原則？保護敏感客戶資料並限制授權人員存取系統：」
+ * 問責制
+ * 公平性
+ * 包容性
+ * 隱私與安全
+
+第 97 題｜答案：4
+你正在檢視公司使用 AI 的最佳實務。 每個任務代表哪一個 Microsoft 負責任的 AI 原則？要回答，將適當的原則拖到正確的任務上。 每個任務可以只用一次、多次，或根本不用。你可能需要拖動分割條到面板間或捲動才能查看內容。 「告知使用者與 AI 系統互動，並說明系統的能力與限制：」
+ * 問責制
+ * 公平性
+ * 可靠性與安全性
+ * 透明度
+
+第 98 題｜答案：4
+貴公司正在探索在智慧家庭裝置中使用語音辨識技術。公司希望找出任何可能無意中忽略特定用戶群的障礙。 這是 Microsoft 負責任 AI 指導原則的一個範例？
+ * 公平性
+ * 問責機制
+ * 隱私與安全
+ * 包容性
+
+第 99 題｜答案：2
+選擇正確完成句子的答案。 要處理包含圖片的提示，必須在 Microsoft Foundry 中部署___________模型。
+ * 嵌入
+ * 多模態
+ * 語音轉文字
+ * 純文字
+
+第 100 題｜答案：2
+選擇正確完成句子的答案。 當內容提交至 Foundry Tools 中的 Azure Content Understanding 時，分析會被___________。
+ * 同步式
+ * 非同步
+ * 僅以無結構化的純文字回傳
+ * 僅限於光學字元辨識（OCR）處理
+
+第 101 題｜答案：1
+選擇正確完成句子的答案。 ___________ 可以用來從圖片中擷取文字。
+ * 電腦視覺
+ * 生成式人工智慧
+ * 自然語言處理
+
+第 102 題｜答案：2
+選擇正確完成句子的答案。 ___________ 會自動識別並標註圖片中的元素，以提升品質
+ * 內容安全
+ * 影像分析
+ * 光學字元辨識（OCR）
+ * 小型語言模型（SLM）
+
+第 103 題｜答案：2
+選擇正確完成句子的答案。 根據使用者輸入產生新內容的 AI 工作負載就是___________的例子。
+ * 內容理解
+ * 生成式人工智慧
+ * 資訊擷取
+ * 文本分析
+
+第 104 題｜答案：3
+選擇正確完成句子的答案。 將客戶口頭請求轉為書面文字的虛擬助理依賴___________
+ * 關鍵詞語擷取
+ * 自然語言理解（NLU）
+ * 語音轉文字
+ * 文本分析
+
+第 105 題｜答案：3
+（圖片內容：使用者傳送訊息 "How do I programmatically update my Knowledge Base?" -> Request -> JSON Response -> 回覆 "You can use our REST APIs to manage your Knowledge Base. See here for details: https://aka.ms/kb-info"）
+圖中顯示的是哪一種 AI 解決方案？
+ * 情感分析解決方案
+ * 電腦視覺應用
+ * 一名Agent
+ * 機器學習模
+
+第 106 題｜答案：3
+你有一個 Microsoft Foundry 專案，裡面有一個具視覺功能的聊天模型部署。 你正在開發一個使用 responses API 的 Python 應用程式。應用程式會發送包含使用者提示與本機 JPEG 影像的請求。你必須在請求（request）中包含該本機（local）影像。 你應該用哪個數值來輸入影像？
+ * C:\images\photo.jpg
+ * https://<your-storage-account>.blob.core.windows.net/<container>/<file>.jpg
+ * data:image/jpeg;base64,<binary_image_data>
+ * file:///C:/images/photo.jpg
+
+第 107 題｜答案：1
+你正在開發一個透過 Foundry Tools 中的 Azure Content Understanding 來分析發票的應用程式。 你有一個名為 invoiceAnalyzer 的自訂分析器。 你需要用分析器來處理發票檔案。 你應該如何完成 Python 程式碼？
+poller = client.begin_analyze (
+    ___________ ="invoiceAnalyzer",
+    input_url=url )
+
+ * analyzer_id
+ * extraction_type
+ * model_name
+ * schema_id
+
+第 108 題｜答案：2
+你在 Microsoft Foundry 中部署一個名為 gpt-image-1 的模型。 你需要使用 OpenAI 影像 API 從文字提示生成影像。 你應該如何完成 Python 程式碼？
+response = client.___________ (
+    model="gpt-image-1",
+    prompt=prompt )
+
+ * chat.completions.create
+ * images.generate
+ * responses.create
+ * responses.generate
+
+第 109 題｜答案：1
+哪一項是 Microsoft 負責任 AI 透明度原則的範例？
+ * 協助使用者了解 AI 系統所做的決策
+ * 確保機會平等分配給所有申請者
+ * 確保開發人員對其建立的解決方案負責
+ * 確保使用者的特殊權限資料以安全的方式儲存
+
+第 110 題｜答案：1
+你正在開發一個語音應用程式，能透過 Foundry 工具中的 Azure Voice 來聆聽語音指令並將其轉換成文字。 你應該如何完成 Python 程式碼？
+import azure.cognitiveservices.speech as speechsdk
+...
+speech_config = speechsdk.SpeechConfig ( subscription=key, region=region )
+recognizer = speechsdk.SpeechRecognizer ( speech_config=speech_config ) ___________
+
+ * recognizer.recognize_once ( )
+ * recognizer.speak_text_async ( 'Ready' )
+ * recognizer.start_continuous_recognition ( )
+ * recognizer.start_keyword_recognition ( )
+
+第 111 題｜答案：4
+你有一個包含願景驅動模型部署的 Microsoft Foundry 專案。 你需要開發一個使用 Azure OpenAI 客戶端函式庫來向模型發送提示的應用程式。 你應該如何完成 Python 程式碼？
+response = client.___________.create (
+    model="gpt-4",
+    input=prompt,
+)
+
+ * models
+ * embeddings
+ * images
+ * responses
+
+第 112 題｜答案：1
+你正在開發一個應用程式，能將文字轉換成語音，並透過 Foundry Tools 中的 Azure Speech 將合成音訊儲存成檔案。你該如何完成 Python 程式碼？
+import azure.cognitiveservices.speech as speechsdk
+...
+speech_config = speechsdk.SpeechConfig ( subscription=key, region=region )
+audio_config = speechsdk.audio.___________
+synthesizer = speechsdk.SpeechSynthesizer (
+    speech_config=speech_config,
+    audio_config=audio_config
+)
+...
+
+ * AudioOutputConfig ( filename="output.wav" )
+ * AudioOutputConfig ( stream )
+ * AudioStreamFormat ( wave_stream_format=AudioStreamWaveFormat.PCM )
+
+第 113 題｜答案：1
+您在 Microsoft Foundry 中部署了多模態模型。 您需要設定模型來分析影像，並提供該影像的畫面摘要和音訊摘要。 應傳送至模型的使用者提示數目下限為何？
+ * 1
+ * 2
+ * 3
+ * 4
+
+第 114 題｜答案：1
+說明用以訓練模型的資料來源是哪一項負責任 AI 原則的範例？
+ * 透明度
+ * 隱私權和安全性
+ * 公平性
+ * 可靠性和安全性
+
+第 115 題｜答案：2
+你正在開發一個應用程式，透過 Foundry 工具中的 Azure Content Understanding來分析發票。 你需要確保應用程式在處理完成後會取得分析結果。 你應該如何完成 Python 程式碼？
+poller = client.begin_analyze (
+    analyzer_id="invoice",
+    input_url=url
+)
+result = poller.___________ ( )
+
+ * get_results
+ * result
+ * status
+ * wait
+
+第 116 題｜答案：1
+你正在開發一個應用程式，透過 Foundry Tools 中的 Azure Content Understanding，從不同類型的內容中擷取結構化資訊。 你需要擷取掃描的發票（PDF格式）和語音信箱錄音（WAV）格式。 每種內容類型應該使用哪種分析器？回答方式是將適當的分析器類型拖曳到正確的內容類型。每種分析儀類型可使用一次、多次，或完全不使用。你可能需要拖動分割條到面板間或捲動才能查看內容。 「語音信箱錄音：___________」
+ * 音訊分析儀
+ * 文件分析器
+ * 影像分析儀
+ * 影片分析儀
+
+第 117 題｜答案：1
+你有以下 REST API 請求。 你應該使用哪個 Azure OpenAI 模型來處理這個請求？
+body = {
+    "prompt": "A polar bear on the beach holding an icecream",
+    "size": "1024x1024",
+    "n": 1,
+    "style": "vivid"
+}
+
+ * DALL-E
+ * Codex
+ * GPT-4.1
+ * Whisper
+
+第 118 題｜答案：2
+你正在開發一個應用程式，透過 Foundry Tools 中的 Azure Content Understanding，從不同類型的內容中擷取結構化資訊。 你需要擷取掃描的發票（PDF格式）和語音信箱錄音（WAV）格式。 每種內容類型應該使用哪種分析器？回答方式是將適當的分析器類型拖曳到正確的內容類型。每種分析儀類型可使用一次、多次，或完全不使用。你可能需要拖動分割條到面板間或捲動才能查看內容。 「掃描發票：___________」
+ * 音訊分析儀
+ * 文件分析器
+ * 影像分析儀
+ * 影片分析儀
+
+MCF AI-901（複選題）
+
+第 1 題｜答案：1, 3, 5
+你正在開發一個簡單的應用程式，使用 Microsoft Foundry SDK 向模型發送聊天提示。 執行應用程式時，你應該在程式碼中提供哪三個元素？
+ * 端點網址
+ * Foundry專案的顯示名稱
+ * 模型部署名稱
+ * 工作類型
+ * 認證資訊
+
+第 2 題｜答案：2, 4
+哪兩個情境是自然語言處理工作負載的範例？每個正確答案都呈現完整的解決方案。
+ * 監控機器溫度，當溫度達到特定閾值時啟動風扇
+ * 一個網站上的客服人員，利用知識庫互動式回應使用者的問題
+ * 自動將頭燈插入汽車的組裝線機械
+ * 家中的智慧裝置，能回應「今天天氣會如何？」等問題。
+
+第 3 題｜答案：1, 2, 4
+Microsoft 負責任 AI 的三大指導原則是什麼？每個正確答案都呈現完整的解決方案。
+ * 可靠性與安全性
+ * 公平性
+ * 主觀性
+ * 包容性
+ * 決定性
+ * 知識能力
+
+第 4 題｜答案：2, 4
+在哪兩種情境下可以使用語音辨識？每個正確答案都呈現完整的解決方案。
+ * 為火車站建立自動化公共廣播系統
+ * 製作電話通話或會議的逐字稿
+ * 車內系統能朗讀文字
+ * 為錄製或直播影片提供隱藏字幕
+
+第 5 題｜答案：4, 5
+在對生成式 AI 模型提供提示（prompting）時，指令（instructions）的兩個目的是什麼？
+ * 定義發生推論的 Azure 區域
+ * 定義模型的每分鐘 Token 數（TPM）分配
+ * 選擇要使用的模型
+ * 定義對模型回應的限制
+ * 定義代理程式的角色與行為
+
+第 6 題｜答案：2, 4
+您有一個包含啟用視覺功能的模型部署（vision-enabled model deployment）的 Microsoft Foundry 專案。您正在開發一個會將圖片傳送給該模型的應用程式。您必須確保模型能夠分析這些圖片。您可以用哪兩種格式提供圖片？
+ * 描述圖片內容的 JSON 文件
+ * 圖片的公開可存取 URL
+ * 圖片的 UTF-8 編碼文字描述
+ * base64 編碼的圖片資料字串
+
+第 7 題｜答案：4, 2
+你有一個名為 project1 的 Microsoft Foundry 專案，裡面有一個名為 Resource1 的 Azure OpenAI 資源。 對 Resource1 來說，你可以使用名為 my-mini-gpt 的模型部署來部署 gpt-4.1-mini 模型。你需要從應用程式連接到 my-mini-gpt。 你應該如何完成 Python 程式碼？
+client = OpenAI ( api_key="...",
+base_url="https://___[A]___.openai.azure.com/openai/v1/", )
+
+response = client.responses.create (
+    model="___[B]___",
+    ...
+)
+
+ * gpt-4.1-mini
+ * my-mini-gpt
+ * project1
+ * resource1
+
+第 8 題｜答案：2, 4
+你有一個包含願景驅動模型部署的 Microsoft Foundry 專案。 你正在開發一個應用程式，將影像傳送給模型。 你需要確保模型能夠分析這些影像。你可以用哪兩種格式提供影像？
+ * 一個描述影像內容的 JSON 文件
+ * 一張公開可存取的影像網址
+ * 影像的 UTF-8 編碼文字描述
+ * 一個 base64 編碼的影像資料字串
+
+第 9 題｜答案：2, 1
+您有一個包含模型部署（model deployment）的 Microsoft Foundry 專案。您正在開發一個應用程式，該程式會將圖片與使用者的問題傳送給模型。您需要在同一個請求（request）中同時傳送文字與圖片內容，以便模型能回傳解答。您該如何完成這段 Python 程式碼？
+model=os.getenv ( "MODEL1" )，
+
+input=[
+    {
+        "role": "user"，
+        "content": [
+            {"type": "___[A]___", "text": "What is in this image ? Provide 3 b"}
+            {"type": "___[B]___", "image_url": image_url}
+        ]，
+    }
+]
+
+ * input_image
+ * input_text
+ * input_url
+ * output_image
+ * output_text
+
+第 10 題｜答案：4, 5
+在提示生成式 AI 模型時，指令有兩個目的是什麼？
+ * 定義了推理發生的Azure區域
+ * 定義模型的每分鐘代幣數（TPM）分配
+ * 選擇使用哪種模型
+ * 定義模型反應的限制條件
+ * 定義Agent的角色與行為
+
+第 11 題｜答案：1, 3, 5
+您正在開發一個簡單的應用程式，該程式會使用 Microsoft Foundry SDK 傳送聊天提示（chat prompts）給模型。
+為了執行此應用程式，您應該在程式碼中提供哪三個元素？
+ * 端點 URL（the endpoint URL）
+ * Foundry 專案顯示名稱（the Foundry project display name）
+ * 模型部署名稱（the model deployment name）
+ * 任務類型（the task type）
+ * 憑證（credentials）
+
+第 12 題｜答案：2, 4
+哪兩個情境是自然語言處理（Natural Language Processing）工作負載的範例？每個正確答案皆代表一個完整的解決方案。
+ * 監控機器的溫度，當溫度達到特定閾值時開啟風扇
+ * 網站上的代理程式，使用知識庫來互動式回答使用者的問題
+ * 裝配線機器，能自動將頭燈安裝到汽車上
+ * 家中的智慧型裝置，能回答諸如「今天天氣會怎樣？」之類的問題
+
+第 13 題｜答案：1, 2, 4
+Microsoft 微軟負責任 AI（Responsible AI）的三個指導原則是什麼？
+ * 可靠性與安全性
+ * 公平性
+ * 主觀性
+ * 包容性
+ * 果斷性
+ * 知識淵博
+
+第 14 題｜答案：2, 4
+在哪兩個情境下您可以使用語音辨識（speech recognition）？
+ * 建立火車站的自動廣播系統
+ * 建立電話通話或會議的逐字稿
+ * 朗讀文字訊息的車載系統
+ * 為錄影或直播影片提供隱藏式字幕
