@@ -10,7 +10,43 @@
 </head>
 <body style='opacity:0'>
 
-<div data-def='data:Info'><textarea type='hidden' data-v='value:doc'>{
+<section class='page col'>
+	<div class='h1 ac' style='margin-bottom:1em'>人工智慧商務應用</div>
+	<div class="frame">
+		<div>😊 <a href="mailto:porshenlai@gm.chihlee.edu.tw">Porshen Lai</a></div>
+		<div>🎓 Department of Finance,</div>
+		<div>🏫 Chihlee University of Technology</div>
+		<div>🕑 2026, Winter</div>
+	</div>
+</section>
+
+<section>
+	<h2>課程資訊</h2>
+	<div data-xl='autoform:pre'>
+		<table align='center' class='nvtable' width='95%'><tbody>
+			<tr><th>科目名稱:</th><td data-v='text:科目名稱'></td></tr>
+			<tr><th>學分:</th><td data-v='text:學分'></td></tr>
+			<tr><th>授課教師:</th><td data-v='text:授課教師'></td></tr>
+			<tr><th>開課系科:</th><td data-v='text:開課系科'></td></tr>
+			<tr><th>開課時間:</th><td data-v='text:開課時間'></td></tr>
+			<tr><th>開課教室:</th><td data-v='text:開課教室'></td></tr>
+			<tr><th>線上教室:</th><td><a data-v='attr:href:Google教室'>Google Classroom</a></td></tr>
+			<tr><th>課程群組:</th><td><a data-v='attr:href:Line群組'>Line</a></td></tr>
+			<tr><th>輔導證照:</th><td data-c='foreach:輔導證照'>
+				<a data-v='attr:href:U'><div data-v='text:N'></div></a>
+			</td></tr>
+			<tr><th>輔導競賽:</th><td data-c='foreach:輔導競賽'>
+				<a data-v='attr:href:U'><div data-v='text:N'></div></a>
+				<div class='red' style='font-size:50%'>參加競賽將得到期末專題優惠</div>
+			</td></tr>
+			<tr><th>成績比率:</th><td data-c='kvs:成績比率'>
+				<div>
+					<span data-v='text:_k_'></span>
+					<span data-v='text:_v_'></span>
+				</div>
+			</td></tr>
+		</tbody></table>
+		<pre>{
 "科目名稱":"人工智慧商務應用",
 "授課教師":["賴柏伸"],
 "學分":"選修 (2)",
@@ -43,81 +79,45 @@
 	"E-Mail":"porshenlai@gm.chihlee.edu.tw"
 },
 "關鍵字":["Generative AI","DIKW Hierarchy","AI Evolution","AI Certification","Competition"]
-}</textarea></div>
-
-<section class='page col'>
-	<div class='h1 ac' style='margin-bottom:1em'>人工智慧商務應用</div>
-	<div class="frame">
-		<div>😊 <a href="mailto:porshenlai@gm.chihlee.edu.tw">Porshen Lai</a></div>
-		<div>🎓 Department of Finance,</div>
-		<div>🏫 Chihlee University of Technology</div>
-		<div>🕑 2026, Winter</div>
+}</pre>
 	</div>
 </section>
 
-<section data-xl='template:&this:Info'>
-	<h2>課程資訊</h2>
-	<table align='center' class='nvtable' width='95%'><tbody>
-		<tr><th>科目名稱:</th><td data-v='text:科目名稱'></td></tr>
-		<tr><th>學分:</th><td data-v='text:學分'></td></tr>
-		<tr><th>授課教師:</th><td data-v='text:授課教師'></td></tr>
-		<tr><th>開課系科:</th><td data-v='text:開課系科'></td></tr>
-		<tr><th>開課時間:</th><td data-v='text:開課時間'></td></tr>
-		<tr><th>開課教室:</th><td data-v='text:開課教室'></td></tr>
-		<tr><th>線上教室:</th><td><a data-v='attr:href:Google教室'>Google Classroom</a></td></tr>
-		<tr><th>課程群組:</th><td><a data-v='attr:href:Line群組'>Line</a></td></tr>
-		<tr><th>輔導證照:</th><td data-c='foreach:輔導證照'>
-			<a data-v='attr:href:U'><div data-v='text:N'></div></a>
-		</td></tr>
-		<tr><th>輔導競賽:</th><td data-c='foreach:輔導競賽'>
-			<a data-v='attr:href:U'><div data-v='text:N'></div></a>
-			<div class='red' style='font-size:50%'>參加競賽將得到期末專題優惠</div>
-		</td></tr>
-		<tr><th>成績比率:</th><td data-c='kvs:成績比率'>
-			<div>
-				<span data-v='text:_k_'></span>
-				<span data-v='text:_v_'></span>
-			</div>
-		</td></tr>
-	</tbody></table>
-</section>
-
-<section data-xl='template:&this:Info'>
+<section>
 	<h2>課程簡介</h2>
 	<div class='frame'>
 		<p>本課程將帶領同學從「學習智慧」與「運⽤智慧進⾏推論」的觀點出發，探討⼈⼯智慧的發展脈絡。課程內容涵蓋從 ANI（弱⼈⼯智慧）、AGI（通⽤⼈⼯智慧）到 ASI（超級⼈⼯智慧）的歷史演進與未來展望，並深⼊解析 DIKW（資料、資訊、知識、智慧）⾦字塔架構，引導同學反思「智慧」的本質與定義。</p>
-  <p>隨著理解⼈類如何從觀察中歸納規則、發掘智慧的歷程，同學不僅能認識創造智能的⽅法與演進，更將培養正確使⽤「⽣成式⼈⼯智慧（Generative AI）」的核⼼素養——在追求效率的同時，仍能保持主體性，成為⽣活的主⼈，並精準掌控這項強⼤的⼯具。此外，本課程亦將輔導同學考取相關⼈⼯智慧應⽤能⼒證照，並⿎勵且指導同學組隊參加競賽，將商務創意發想付諸實現。</p>
+		<p>隨著理解⼈類如何從觀察中歸納規則、發掘智慧的歷程，同學不僅能認識創造智能的⽅法與演進，更將培養正確使⽤「⽣成式⼈⼯智慧（Generative AI）」的核⼼素養——在追求效率的同時，仍能保持主體性，成為⽣活的主⼈，並精準掌控這項強⼤的⼯具。此外，本課程亦將輔導同學考取相關⼈⼯智慧應⽤能⼒證照，並⿎勵且指導同學組隊參加競賽，將商務創意發想付諸實現。</p>
 	</div>
 	<div class='frame'>
 		<p>This course explores the evolution of artificial intelligence through the lenses of "acquiring intelligence" and "applying intelligence for reasoning." Covering the historical trajectory and future expectations from ANI (Artificial Narrow Intelligence) and AGI (Artificial General Intelligence) to ASI (Artificial Superintelligence), the curriculum introduces the DIKW (Data, Information, Knowledge, Wisdom) hierarchy to guide students in reflecting on the true essence of "intelligence."</p>
-  <p>By examining how humans induce rules from observations and uncover intellectual processes, students will not only understand the methodology and evolution of creating intelligence, but also cultivate the essential literacy to utilize Generative AI effectively. The course empowers students to harness this powerful tool with precise control, enhancing efficiency while remaining the masters of their own lives. Furthermore, this course provides official guidance for the related AI Certification and actively encourages students to participate in Competitions to pitch and develop their innovative business ideas.</p>
+		<p>By examining how humans induce rules from observations and uncover intellectual processes, students will not only understand the methodology and evolution of creating intelligence, but also cultivate the essential literacy to utilize Generative AI effectively. The course empowers students to harness this powerful tool with precise control, enhancing efficiency while remaining the masters of their own lives. Furthermore, this course provides official guidance for the related AI Certification and actively encourages students to participate in Competitions to pitch and develop their innovative business ideas.</p>
 	</div>
 </section>
 
-<section data-xl='template:&this:Info'>
+<section>
 	<h2>課程內容</h2>
 	<div style='padding-left:1em'>
-		<h3>📖 參考書: <span data-v='text:教材課本'></span></h3>
-		<div class='fold'>
+		<div>
 			<h3 data-h='fold'>📆 FEB.24 - APR.21</h3>
 			<ul>
 				<li>(01) <b>FEB.24</b>：人工智慧與 SDGs (非同步線上學習)</li>
 				<li>(02-04) <b>MAR.03-MAR.17</b>：人工智慧素養<ul>
-<li>智慧城市 與 工業4.0</li>
-<li><a href='../AI/Literacy.html'>負責任的 AI</a></li>
-<li><a href='../AI/AIL-Specialist.html'>人工智慧素養</a></li>
-</ul></li>
+					<li>智慧城市 與 工業4.0</li>
+					<li><a href='../AI/Literacy.html'>負責任的 AI</a></li>
+					<li><a href='../AI/AIL-Specialist.html'>人工智慧素養</a></li>
+				</ul></li>
 				<li>(05-06) <b>MAR.24-MAR.31</b>：人工智慧背後的數學<ul>
-<li>機率，統計與樣本空間</li>
-<li>回歸，分類與叢集</li>
-<li>統計學習與資料模型</li>
-</ul></li>
+					<li>機率，統計與樣本空間</li>
+					<li>回歸，分類與叢集</li>
+					<li>統計學習與資料模型</li>
+				</ul></li>
 				<li>(07) <b>APR.07</b>：春假</li>
 				<li>(08) <b>APR.14</b>：學習</li>
 				<li>(09) <b>APR.21</b>：期中考試</li>
 			</ul>
 		</div>
-		<div class='fold'>
+		<div>
 			<h3 data-h='fold'>📆 APR.28 - JUN.23</h3>
 			<ul>
 				<li>(10) <b>APR.28</b>：大數據與資料分析</li>

@@ -10,7 +10,42 @@
 </head>
 <body style='opacity:0'>
 
-<div data-def='data:Info'><textarea type='hidden' data-v='value:doc'>{
+<section class='page col'>
+	<div class='h1 ac' style='margin-bottom:1em'>財金應用程式</div>
+	<div class="frame">
+		<div>😊 <a href="mailto:porshenlai@gm.chihlee.edu.tw">Porshen Lai</a></div>
+		<div>🎓 Department of Finance,</div>
+		<div>🏫 Chihlee University of Technology</div>
+		<div>🕑 2026, Winter</div>
+	</div>
+</section>
+
+<section>
+	<h2>課程資訊</h2>
+	<div data-xl='autoform:pre'>
+		<table align='center' class='nvtable' width='95%'><tbody>
+			<tr><th>科目名稱:</th><td data-v='text:科目名稱'></td></tr>
+			<tr><th>學分:</th><td data-v='text:學分'></td></tr>
+			<tr><th>授課教師:</th><td data-v='text:授課教師'></td></tr>
+			<tr><th>開課系科:</th><td data-v='text:開課系科'></td></tr>
+			<tr><th>開課時間:</th><td data-v='text:開課時間'></td></tr>
+			<tr><th>開課教室:</th><td data-v='text:開課教室'></td></tr>
+			<tr><th>線上教室:</th><td><a data-v='attr:href:Google教室'>Google Classroom</a></td></tr>
+			<tr><th>課程群組:</th><td><a data-v='attr:href:Line群組'>Line</a></td></tr>
+			<tr><th>輔導證照:</th><td data-c='foreach:輔導證照'>
+				<a data-v='attr:href:U'><div data-v='text:N'></div></a>
+			</td></tr>
+			<tr><th>輔導競賽:</th><td data-c='foreach:輔導競賽'>
+				<a data-v='attr:href:U'><div data-v='text:N'></div></a>
+			</td></tr>
+			<tr><th>成績比率:</th><td data-c='kvs:成績比率'>
+				<div>
+					<span data-v='text:_k_'></span>
+					<span data-v='text:_v_'></span>
+				</div>
+			</td></tr>
+		</tbody></table>
+		<pre>{
 "科目名稱":"財金APP",
 "授課教師":["賴柏伸"],
 "學分":"選修 (2)",
@@ -42,62 +77,25 @@
 	"電話":"(02)2257-6167 轉 1486",
 	"E-Mail":"porshenlai@gm.chihlee.edu.tw"
 },
-"課程簡介":["本課程承繼 Python 基礎，帶領同學從理論走向實務開發。期中前強化程式架構，涵蓋類別與物件、資料結構與演算法；期中後導入專案開發流程，從使用者故事與 UX/UI 出發，結合網頁技術、人工智慧與情境編碼（Vibe Coding），引導同學打造網頁資訊系統，並以期末專題驗收成果。"],
-"Brief Introduction":["Building on Python fundamentals, this course transitions students from theory to practical development. Before the midterm, it strengthens programming architecture through classes, objects, data structures, and algorithms. Afterward, it introduces a project workflow combining user stories, UX/UI, web technologies, AI, and Vibe Coding to build web information systems, culminating in a final project presentation."],
-"關鍵字":["Object-Oriented Programming","Data Structures & Algorithms","Web Development","User Story & UX/UI","Vibe Coding","AI Integration"]
-}</textarea></div>
-
-<section class='page col'>
-	<div class='h1 ac' style='margin-bottom:1em'>程式設計</div>
-	<div class="frame">
-		<div>😊 <a href="mailto:porshenlai@gm.chihlee.edu.tw">Porshen Lai</a></div>
-		<div>🎓 Department of Finance,</div>
-		<div>🏫 Chihlee University of Technology</div>
-		<div>🕑 2026, Winter</div>
+"關鍵字":["Object-Oriented Programming","Data Structures &amp; Algorithms","Web Development","User Story &amp; UX/UI","Vibe Coding","AI Integration"]
+}</pre>
 	</div>
 </section>
 
-<section data-xl='template:&this:Info'>
-	<h2>課程資訊</h2>
-	<table align='center' class='nvtable' width='95%'><tbody>
-		<tr><th>科目名稱:</th><td data-v='text:科目名稱'></td></tr>
-		<tr><th>學分:</th><td data-v='text:學分'></td></tr>
-		<tr><th>授課教師:</th><td data-v='text:授課教師'></td></tr>
-		<tr><th>開課系科:</th><td data-v='text:開課系科'></td></tr>
-		<tr><th>開課時間:</th><td data-v='text:開課時間'></td></tr>
-		<tr><th>開課教室:</th><td data-v='text:開課教室'></td></tr>
-		<tr><th>線上教室:</th><td><a data-v='attr:href:Google教室'>Google Classroom</a></td></tr>
-		<tr><th>課程群組:</th><td><a data-v='attr:href:Line群組'>Line</a></td></tr>
-		<tr><th>輔導證照:</th><td data-c='foreach:輔導證照'>
-			<a data-v='attr:href:U'><div data-v='text:N'></div></a>
-		</td></tr>
-		<tr><th>輔導競賽:</th><td data-c='foreach:輔導競賽'>
-			<a data-v='attr:href:U'><div data-v='text:N'></div></a>
-		</td></tr>
-		<tr><th>成績比率:</th><td data-c='kvs:成績比率'>
-			<div>
-				<span data-v='text:_k_'></span>
-				<span data-v='text:_v_'></span>
-			</div>
-		</td></tr>
-	</tbody></table>
-</section>
-
-<section data-xl='template:&this:Info'>
+<section>
 	<h2>課程簡介</h2>
-	<div class='frame' data-c='ss:課程簡介'>
-		<p data-v='text:_v_'></p>
+	<div class='frame'>
+		<p>本課程承繼 Python 基礎，帶領同學從理論走向實務開發。期中前強化程式架構，涵蓋類別與物件、資料結構與演算法；期中後導入專案開發流程，從使用者故事與 UX/UI 出發，結合網頁技術、人工智慧與情境編碼（Vibe Coding），引導同學打造網頁資訊系統，並以期末專題驗收成果。</p>
 	</div>
-	<div class='frame' data-c='ss:Brief Introduction'>
-		<p data-v='text:_v_'></p>
+	<div class='frame'>
+		<p>Building on Python fundamentals, this course transitions students from theory to practical development. Before the midterm, it strengthens programming architecture through classes, objects, data structures, and algorithms. Afterward, it introduces a project workflow combining user stories, UX/UI, web technologies, AI, and Vibe Coding to build web information systems, culminating in a final project presentation.</p>
 	</div>
 </section>
 
-<section data-xl='template:&this:Info'>
+<section>
 	<h2>課程內容</h2>
 	<div style='padding-left:1em'>
-		<h3>📖 參考書: <span data-v='text:教材課本'></span></h3>
-		<div class='fold'>
+		<div>
 			<h3 data-h='fold'>📆 FEB.23 - APR.20</h3>
 			<ul>
 				<li>(01) <b>FEB.23</b>：應用程式與 SDGs (非同步線上學習)</li>
@@ -110,7 +108,7 @@
 				<li>(09) <b>APR.20</b>：期中考試</li>
 			</ul>
 		</div>
-		<div class='fold'>
+		<div>
 			<h3 data-h='fold'>📆 APR.27 - JUN.22</h3>
 			<ul>
 				<li>(10) <b>APR.27</b>：使用者故事，使用者體驗與使用者介面</li>
